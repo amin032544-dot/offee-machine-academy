@@ -2,233 +2,289 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#352319">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211a16">
 <title>Coffee Machine Academy</title>
 <style>
-:root{--ink:#29221e;--muted:#766c64;--cream:#f7f3ed;--paper:#fff;--brown:#3b281d;--accent:#946343;--line:#e9e1d8;--soft:#f2ebe3;--green:#47745b;--red:#a45143;--shadow:0 8px 24px rgba(55,38,25,.06)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;line-height:1.65}
-.hero{background:linear-gradient(135deg,#38251a,#513725);color:#fff;padding:34px 22px 30px}.wrap{max-width:980px;margin:auto}.eyebrow{font-size:12px;letter-spacing:3px;font-weight:800;color:#d9b99e}.hero h1{font-size:clamp(27px,5vw,42px);line-height:1.25;margin:10px 0 12px;font-weight:800}.hero p{color:#e6d9cf;margin:0;max-width:720px}.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #806b5d;background:#ffffff12;border-radius:16px;padding:8px 13px;font-size:14px;color:#f6eee8}
-main{max-width:980px;margin:auto;padding:0 18px 48px}.intro{background:#fff;border:1px solid var(--line);border-radius:22px;padding:19px 21px;margin-top:0;transform:translateY(0);box-shadow:var(--shadow)}.intro h2{font-size:20px;margin:0 0 5px}.intro p{color:var(--muted);margin:0}.toolbar{display:grid;grid-template-columns:1fr 210px;gap:12px;margin:24px 0 28px}.toolbar input,.toolbar select{width:100%;background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px 15px;font:inherit;color:var(--ink);outline:none}.toolbar input:focus,.toolbar select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #94634320}
-.lesson{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;margin:0 0 18px;box-shadow:var(--shadow)}.lesson-head{margin-bottom:15px}.kicker{font-size:12px;letter-spacing:2px;font-weight:800;color:var(--accent)}.lesson h2{font-size:23px;line-height:1.35;margin:5px 0 7px}.lead{color:var(--muted);margin:0}.subhead{font-size:17px;margin:20px 0 8px}.note{background:#f8f4ef;border:1px solid #eee4d9;border-radius:14px;padding:13px 15px;color:#5f5147;margin:13px 0}.warn{background:#fbf2ef;border-color:#f0d8d1;color:#74443a}.good{background:#f0f6f1;border-color:#dceade;color:#3f6049}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff}.mini h3{font-size:16px;margin:0 0 5px}.mini p{margin:0;color:var(--muted);font-size:14px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:12px 0}table{border-collapse:collapse;width:100%;min-width:540px;font-size:14px}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f7f2ec;font-weight:750}tr:last-child td{border-bottom:0}
-button{font:inherit;cursor:pointer}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:9px 13px}.tab.active{background:var(--brown);border-color:var(--brown);color:#fff}.diagram{background:#fbf8f4;border:1px solid var(--line);border-radius:17px;padding:12px;overflow:hidden}.diagram svg{display:block;width:100%;height:auto}.hotspot{cursor:pointer}.hotspot circle{fill:#946343;stroke:#fff;stroke-width:2}.hotspot text{fill:white;font-size:12px;font-weight:bold;text-anchor:middle;dominant-baseline:middle}.hotspot:focus circle,.hotspot:hover circle{fill:#47745b;stroke:#e2eee4;stroke-width:4}.detail-panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;margin-top:12px;min-height:130px}.detail-panel h3{margin:0 0 6px}.detail-panel p{margin:5px 0;color:var(--muted)}.detail-panel strong{color:var(--ink)}
-.pump-visual{display:grid;grid-template-columns:140px 1fr;gap:14px;align-items:center;background:#faf7f3;border:1px solid var(--line);padding:14px;border-radius:16px}.pump-icon{height:110px;border-radius:15px;background:#eee3d8;display:grid;place-items:center}.pump-icon svg{width:90px;height:90px}.pump-visual h3{margin:0 0 5px}.pump-visual p{margin:0;color:var(--muted);font-size:14px}
-details{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:#fff}summary{cursor:pointer;padding:13px 15px;font-weight:700}details .inside{padding:0 15px 14px;color:var(--muted)}.tag{display:inline-block;border-radius:20px;background:#f0e7de;color:#76543b;padding:3px 9px;font-size:12px;margin:2px}
-.footer{text-align:center;color:#8b8178;font-size:12px;padding:25px 10px}.hidden{display:none!important}.empty{text-align:center;color:var(--muted);padding:30px}
-@media(max-width:620px){.hero{padding:27px 20px 25px}.toolbar{grid-template-columns:1fr}.lesson{padding:17px;border-radius:19px}.lesson h2{font-size:21px}.grid2{grid-template-columns:1fr}.pump-visual{grid-template-columns:1fr}.pump-icon{height:85px}.intro{padding:17px}.pills{gap:7px}.pill{font-size:13px}}
+:root{--ink:#251d18;--muted:#786d65;--cream:#f7f3ee;--paper:#fff;--line:#e9e0d8;--accent:#8b5738;--soft:#f0e5da;--green:#52745d;--red:#a34f42}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+header{background:linear-gradient(135deg,#211a16,#493326);color:#fff;padding:26px 18px 24px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+.kicker{font-size:11px;letter-spacing:2px;color:#d9b99e;font-weight:700}
+h1{font-size:27px;line-height:1.2;margin:8px 0}.sub{color:#e5d6ca;font-size:14px;max-width:620px}
+.stats{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}.stat{background:#ffffff18;border:1px solid #ffffff22;padding:8px 12px;border-radius:12px;font-size:12px}
+main{padding:18px 0 40px}.toolbar{display:flex;gap:9px;margin-bottom:14px;flex-wrap:wrap}
+input,select{font:inherit;border:1px solid var(--line);background:white;border-radius:12px;padding:12px;color:var(--ink);min-width:0}
+#search{flex:1;min-width:190px}
+.filters{display:flex;gap:7px;overflow:auto;padding:2px 0 12px}
+.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;white-space:nowrap;font-size:12px;color:var(--muted);cursor:pointer}
+.filter.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.intro{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:14px}
+.intro strong{display:block;margin-bottom:3px}.intro p{margin:0;color:var(--muted);font-size:13px}
+.section-title{font-size:17px;margin:20px 2px 10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;margin:9px 0;overflow:hidden}
+.cardhead{display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer}
+.num{width:38px;height:38px;display:grid;place-items:center;background:var(--soft);border-radius:12px;color:var(--accent);font-weight:800;font-size:13px;flex-shrink:0}
+.heading{flex:1;min-width:0}.heading b{display:block;font-size:15px}.heading small{color:var(--muted);font-size:12px}
+.chev{color:var(--muted);font-size:20px;transition:.2s}.card.open .chev{transform:rotate(180deg)}
+.content{display:none;padding:0 15px 16px;border-top:1px solid #f1ebe5}.card.open .content{display:block}
+.content h3{font-size:13px;margin:14px 0 4px;color:var(--accent)}.content p,.content li{font-size:13px;color:#514740;margin:5px 0}
+.content ul{padding-left:19px;margin:5px 0}
+.tip{background:#f7f1eb;border-left:3px solid var(--accent);padding:10px 12px;border-radius:7px;margin-top:12px;font-size:12px;color:#55473d}
+.tag{display:inline-block;background:#edf2ed;color:var(--green);font-size:10px;border-radius:20px;padding:3px 8px;margin:2px 3px 0 0}
+.empty{display:none;text-align:center;padding:30px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+
+.machine-map{background:#fff;border:1px solid var(--line);border-radius:18px;margin:18px 0 22px;overflow:hidden}
+.map-intro{padding:18px 18px 12px}.map-kicker{font-size:10px;letter-spacing:1.8px;color:var(--accent);font-weight:800}
+.map-intro h2{font-size:20px;margin:5px 0}.map-intro p{font-size:13px;color:var(--muted);margin:0}
+.map-layout{display:grid;grid-template-columns:1fr;gap:12px;padding:0 12px 14px}
+.diagram-wrap{background:#faf7f3;border:1px solid var(--line);border-radius:14px;padding:8px;min-width:0}
+.diagram-label{font-size:11px;color:var(--muted);padding:5px 5px 0}
+.diagram-wrap svg{width:100%;height:auto;display:block}
+.pin{cursor:pointer;outline:none}.pin circle{fill:#8b5738;stroke:#fff;stroke-width:3;transition:.15s}.pin text{fill:#fff;font-size:12px;font-weight:800;text-anchor:middle;pointer-events:none}.pin:hover circle,.pin:focus circle,.pin.selected circle{fill:#315e78;stroke:#e4c9b1;stroke-width:5}
+.flow-legend{display:flex;gap:12px;flex-wrap:wrap;padding:0 5px 7px;font-size:10px;color:var(--muted)}
+.flow-legend span{display:flex;align-items:center;gap:5px}.flow-legend i{width:17px;height:4px;border-radius:5px;display:inline-block}.flow-legend .blue{background:#3986b8}.flow-legend .orange{background:#c87538}.flow-legend .dash{height:0;border-top:2px dashed #8d8790}
+.map-note{font-size:10px;color:var(--muted);padding:5px 7px;line-height:1.5}
+.part-panel{border:1px solid var(--line);border-radius:14px;padding:15px;background:#fff}
+.part-number{font-size:10px;letter-spacing:1px;color:var(--accent);font-weight:800}
+.part-panel h3{font-size:19px;margin:4px 0 5px}.part-desc{font-size:12px;color:var(--muted);margin:0 0 10px}
+.part-info{border-top:1px solid #f0e9e2;padding:9px 0 2px}.part-info b{font-size:12px;color:#6b4a35}.part-info p{font-size:12px;color:#514740;margin:3px 0 6px}.part-info.warn b{color:#a34f42}
+.flow-steps{padding:12px 16px 16px;background:#f8f4ef;border-top:1px solid var(--line)}.flow-steps h3{font-size:15px;margin:0 0 10px}
+.steps{display:flex;align-items:stretch;gap:6px;overflow-x:auto;padding-bottom:4px}.steps div{min-width:105px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px}.steps b{display:block;font-size:10px}.steps small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.steps>span{align-self:center;color:var(--accent);font-weight:800}
+@media(min-width:760px){.map-layout{grid-template-columns:minmax(0,1.55fr) minmax(250px,.8fr);align-items:start}.part-panel{position:sticky;top:12px}.map-intro{padding:20px 20px 14px}}
+
+
+.pump-lesson{background:#fff;border:1px solid var(--line);border-radius:18px;margin:18px 0 22px;overflow:hidden}
+.pump-head{padding:18px 18px 12px}.pump-head h2{font-size:20px;margin:5px 0}.pump-head p{font-size:13px;color:var(--muted);margin:0}
+.pump-tabs{display:flex;gap:8px;padding:0 16px 12px}.pump-tab{border:1px solid var(--line);background:#faf7f3;color:var(--muted);border-radius:999px;padding:9px 14px;font:inherit;font-size:12px;cursor:pointer}.pump-tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pump-detail{display:grid;grid-template-columns:1fr;gap:12px;padding:0 15px 16px}.pump-visual{background:#faf7f3;border:1px solid var(--line);border-radius:14px;padding:8px;display:flex;align-items:center}.pump-visual svg{width:100%;height:auto}
+.pump-copy{padding:4px 2px}.pump-label{font-size:10px;letter-spacing:1px;color:var(--accent);font-weight:800}.pump-copy h3{font-size:19px;margin:3px 0}.pump-copy>p{font-size:13px;color:var(--muted);margin:0 0 10px}.pump-facts{border-top:1px solid var(--line)}.pump-facts div{padding:8px 0;border-bottom:1px solid #f0e9e2}.pump-facts b{display:block;font-size:12px;color:#6b4a35}.pump-facts span{display:block;font-size:12px;color:#514740;margin-top:2px}
+.pump-compare,.pump-check{padding:14px 16px;border-top:1px solid var(--line)}.pump-compare h3,.pump-check h3{font-size:15px;margin:0 0 10px}
+.compare-scroll{overflow-x:auto}.compare-table{width:100%;border-collapse:collapse;min-width:560px;font-size:11px}.compare-table th,.compare-table td{padding:9px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}.compare-table thead th{background:#f3ece5;color:#5b4638}.compare-table tbody th{background:#faf7f3;white-space:nowrap;width:105px}.compare-table td{color:#514740}.pump-compare .tip{margin-top:10px}
+.check-grid{display:grid;grid-template-columns:1fr;gap:8px}.check-grid div{background:#faf7f3;border:1px solid var(--line);border-radius:11px;padding:10px}.check-grid b{font-size:12px}.check-grid p{font-size:11px;color:var(--muted);margin:3px 0 0}.warning-tip{border-left-color:#a34f42}
+@media(min-width:650px){.pump-detail{grid-template-columns:.9fr 1.1fr;align-items:center}.check-grid{grid-template-columns:1fr 1fr}}
+
+@media(min-width:650px){h1{font-size:34px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{margin:0}.section-title{margin-top:25px}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
-<div class="eyebrow">COFFEE MACHINE ACADEMY</div>
+<header><div class="wrap">
+<div class="kicker">COFFEE MACHINE ACADEMY</div>
 <h1>เรียนรู้ระบบเครื่องชงกาแฟ</h1>
-<p>คู่มือภาษาไทยสำหรับทำความเข้าใจส่วนประกอบ ฟังก์ชัน และผลต่อการสกัดกาแฟ ตั้งแต่ระบบน้ำจนถึงการดูแลรักษา</p>
-<div class="pills"><span class="pill">📘 24 บทเรียน</span><span class="pill">☕ ครอบคลุมระบบหลัก</span><span class="pill">🔎 ค้นหาและเลือกหมวดได้</span></div>
+<div class="sub">คู่มือภาษาไทยสำหรับทำความเข้าใจส่วนประกอบ ฟังก์ชัน และผลต่อการสกัดกาแฟ ตั้งแต่ระบบน้ำจนถึงการดูแลรักษา</div>
+<div class="stats"><div class="stat">📘 24 บทเรียน</div><div class="stat">☕ ครอบคลุมทุกระบบ</div><div class="stat">🔎 ค้นหาและเลือกหมวดได้</div></div>
 </div></header>
-<main>
-<section class="intro"><h2>วิธีใช้แอป</h2><p>เลือกหมวดหรือพิมพ์ค้นหาฟังก์ชัน จากนั้นแตะหัวข้อเพื่ออ่านคำอธิบาย หลักการทำงาน ผลต่อกาแฟ และข้อควรรู้ในการใช้งาน</p></section>
-<div class="toolbar"><input id="search" type="search" placeholder="ค้นหา เช่น อุณหภูมิ, ปั๊ม, วาล์ว..." aria-label="ค้นหาบทเรียน"><select id="filter" aria-label="เลือกหมวด"><option value="all">แสดงทุกบทเรียน</option><option value="พื้นฐาน">พื้นฐานเครื่องชง</option><option value="ระบบน้ำ">ระบบน้ำและแรงดัน</option><option value="การสกัด">การสกัดกาแฟ</option><option value="ดูแลรักษา">การดูแลรักษา</option></select></div>
-<div id="lessons">
+<main class="wrap">
+<div class="intro"><strong>วิธีใช้แอป</strong><p>เลือกหมวดหรือพิมพ์ค้นหาฟังก์ชัน จากนั้นแตะหัวข้อเพื่อเปิดคำอธิบาย แต่ละบทมีหลักการทำงาน ผลต่อกาแฟ และข้อควรรู้ในการใช้งาน</p></div>
+<div class="toolbar"><input id="search" placeholder="ค้นหา เช่น อุณหภูมิ, ปั๊ม, วาล์ว..." aria-label="ค้นหาบทเรียน"><select id="sort"><option value="all">แสดงทุกบทเรียน</option><option value="taste">เน้นผลต่อรสชาติ</option><option value="care">เน้นการดูแลรักษา</option></select></div>
+<div class="filters" id="filters"></div>
 
-<section class="lesson" data-category="พื้นฐาน" data-search="แผนผัง ส่วนประกอบ ภายในเครื่อง ถังน้ำ ปั๊ม หม้อต้ม วาล์ว group head opv pressure gauge">
-<div class="lesson-head"><div class="kicker">LESSON 01 · MACHINE ANATOMY</div><h2>รู้จักส่วนประกอบภายในเครื่องชงกาแฟ</h2><p class="lead">แตะหมายเลขบนแผนผังเพื่อดูหน้าที่ เส้นทางน้ำ และอาการที่อาจพบเมื่ออุปกรณ์มีปัญหา</p></div>
-<div class="diagram">
-<div style="font-size:13px;color:#776b61;margin:0 0 8px">แผนภาพแนวคิดของอุปกรณ์หลัก (ไม่ใช่เส้นทางน้ำมาตรฐานของเครื่องทุกรุ่น)</div>
-<svg viewBox="0 0 700 300" role="img" aria-label="แผนผังส่วนประกอบเครื่องชงกาแฟ">
-<rect x="20" y="25" width="660" height="250" rx="20" fill="#f1eae2" stroke="#b9a99b" stroke-width="3"/>
-<text x="350" y="18" font-size="12" text-anchor="middle" fill="#76685c">โครงเครื่อง / ตัวถัง</text>
-<rect x="48" y="88" width="90" height="135" rx="12" fill="#d9edf4" stroke="#6b9caf" stroke-width="2"/><path d="M50 160 Q75 145 95 160 T136 160 V220 H50Z" fill="#9ccbdc"/><text x="93" y="120" font-size="14" text-anchor="middle" fill="#355b6a">ถังน้ำ</text>
-<circle cx="205" cy="155" r="39" fill="#e7d8c9" stroke="#9b8068" stroke-width="2"/><path d="M190 155 q15 -25 30 0 q-15 25 -30 0" fill="#987458"/><text x="205" y="211" font-size="13" text-anchor="middle" fill="#5f4a38">ปั๊มน้ำ</text>
-<rect x="310" y="78" width="115" height="155" rx="22" fill="#f5dfc9" stroke="#b77f4e" stroke-width="2"/><path d="M325 110 H410 M325 130 H410 M335 200 Q367 185 400 200" stroke="#c48b5c" stroke-width="2" fill="none"/><text x="367" y="151" font-size="16" text-anchor="middle" fill="#69452b">หม้อต้ม</text><text x="367" y="171" font-size="12" text-anchor="middle" fill="#8b684b">Boiler*</text>
-<rect x="485" y="112" width="76" height="62" rx="12" fill="#e4dcf0" stroke="#9481b0" stroke-width="2"/><text x="523" y="148" font-size="14" text-anchor="middle" fill="#5b4c75">วาล์ว</text>
-<rect x="605" y="95" width="42" height="75" rx="7" fill="#d9d5ce" stroke="#8d877d" stroke-width="2"/><path d="M626 170 V215 M612 215 H640" stroke="#8d877d" stroke-width="4"/><text x="626" y="236" font-size="12" text-anchor="middle" fill="#665e55">หัวชง</text>
-<path d="M138 155 H164 M244 155 H310 M425 143 H485 M561 143 H605" stroke="#4387a1" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M155 145 l10 10 -10 10 M295 145 l10 10 -10 10 M470 133 l10 10 -10 10 M590 133 l10 10 -10 10" fill="none" stroke="#4387a1" stroke-width="3"/>
-<text x="151" y="137" font-size="11" fill="#4387a1">น้ำเข้า</text><text x="265" y="137" font-size="11" fill="#4387a1">น้ำแรงดัน</text><text x="448" y="126" font-size="11" fill="#4387a1">น้ำร้อน</text>
-<rect x="470" y="205" width="96" height="34" rx="8" fill="#e8e1d9" stroke="#a99b8c" stroke-dasharray="4 3"/><text x="518" y="226" font-size="12" text-anchor="middle" fill="#66594e">ทางระบาย*</text><rect x="570" y="36" width="76" height="24" rx="7" fill="#e8e1d9" stroke="#a99b8c" stroke-dasharray="3 3"/><text x="608" y="52" font-size="11" text-anchor="middle" fill="#66594e">เกจ*</text><rect x="235" y="228" width="62" height="24" rx="7" fill="#e8e1d9" stroke="#a99b8c" stroke-dasharray="3 3"/><text x="266" y="244" font-size="11" text-anchor="middle" fill="#66594e">OPV*</text>
-<g class="hotspot" tabindex="0" role="button" aria-label="1 ถังน้ำ" data-part="tank"><circle cx="62" cy="68" r="15"/><text x="62" y="68">1</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="2 ปั๊มน้ำ" data-part="pump"><circle cx="205" cy="96" r="15"/><text x="205" y="96">2</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="3 หม้อต้ม" data-part="boiler"><circle cx="367" cy="57" r="15"/><text x="367" y="57">3</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="4 ฮีตเตอร์และเซนเซอร์" data-part="heater"><circle cx="435" cy="235" r="15"/><text x="435" y="235">4</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="5 วาล์วโซลินอยด์" data-part="valve"><circle cx="523" cy="88" r="15"/><text x="523" y="88">5</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="6 หัวชง" data-part="group"><circle cx="650" cy="70" r="15"/><text x="650" y="70">6</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="7 OPV" data-part="opv"><circle cx="270" cy="215" r="15"/><text x="270" y="215">7</text></g>
-<g class="hotspot" tabindex="0" role="button" aria-label="8 เกจวัดแรงดัน" data-part="gauge"><circle cx="580" cy="55" r="15"/><text x="580" y="55">8</text></g>
-</svg><p style="font-size:12px;color:#897e74;margin:4px 0 0">*ภาพนี้แสดงเพียงตัวอย่างความสัมพันธ์ของอุปกรณ์ ไม่ควรใช้ระบุเส้นทางน้ำของเครื่องรุ่นใดรุ่นหนึ่ง เส้นทางจริงอาจต่างกันตามระบบ Single Boiler, Heat Exchanger หรือ Dual Boiler รวมถึงตำแหน่งปั๊ม วาล์ว OPV และเกจ บางรุ่นไม่มีอุปกรณ์ทุกชิ้นตามภาพ</p>
-</div>
-<div class="note warn"><strong>ข้อควรจำ:</strong> แผนภาพนี้ใช้เรียนรู้ชื่อและหน้าที่ของอุปกรณ์เท่านั้น หากต้องการไล่เส้นทางน้ำหรือวิเคราะห์เครื่องจริง ต้องอ้างอิงแผนผังวงจรน้ำ (Hydraulic Diagram) ของยี่ห้อและรุ่นนั้นโดยตรง</div>
-<div class="detail-panel" id="partDetail" aria-live="polite"><h3>เลือกหมายเลขบนแผนผัง</h3><p>รายละเอียดของอุปกรณ์จะแสดงตรงนี้</p></div>
+<section class="machine-map" aria-labelledby="mapTitle">
+  <div class="map-intro">
+    <div class="map-kicker">LESSON 01 · MACHINE ANATOMY</div>
+    <h2 id="mapTitle">รู้จักส่วนประกอบภายในเครื่องชงกาแฟ</h2>
+    <p>แตะหมายเลขบนแผนผังเพื่อดูหน้าที่ เส้นทางน้ำ และอาการที่อาจพบเมื่ออุปกรณ์มีปัญหา</p>
+  </div>
+  <div class="map-layout">
+    <div class="diagram-wrap">
+      <div class="diagram-label">แผนผังระบบเครื่องชงกาแฟเอสเปรสโซ (ภาพจำลองเพื่อการเรียนรู้)</div>
+      <svg viewBox="0 0 720 470" role="img" aria-label="แผนผังเส้นทางน้ำจากถังน้ำ ผ่านปั๊ม หม้อต้ม วาล์ว ไปยังหัวชง">
+        <defs>
+          <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#3986b8" stroke-width="1.5"/></marker>
+          <marker id="arrowHot" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#c87538" stroke-width="1.5"/></marker>
+        </defs>
+        <rect x="18" y="18" width="684" height="432" rx="22" fill="#f9f6f2" stroke="#e6dcd2"/>
+        <path d="M56 75 Q56 58 73 58 H648 Q665 58 665 75 V390 Q665 407 648 407 H73 Q56 407 56 390Z" fill="#eee7df" stroke="#b9a99b" stroke-width="3"/>
+        <path d="M73 88 H648" stroke="#c8b9ab" stroke-width="2"/>
+        <text x="360" y="45" text-anchor="middle" font-size="13" fill="#74665c" font-weight="700">โครงเครื่อง / ตัวถัง</text>
+        <!-- water tank -->
+        <rect x="88" y="132" width="90" height="150" rx="10" fill="#dcecf5" stroke="#6c9fbc" stroke-width="2"/>
+        <path d="M91 194 Q112 184 133 194 T175 194 V273 H91Z" fill="#9bcce4" opacity=".8"/>
+        <text x="133" y="156" text-anchor="middle" font-size="12" fill="#315e78" font-weight="700">ถังน้ำ</text>
+        <text x="133" y="299" text-anchor="middle" font-size="10" fill="#315e78">Water tank</text>
+        <!-- pump -->
+        <circle cx="252" cy="222" r="39" fill="#e7d8c8" stroke="#98745a" stroke-width="2"/>
+        <path d="M233 222 Q252 196 271 222 Q252 248 233 222Z" fill="#98745a"/>
+        <text x="252" y="279" text-anchor="middle" font-size="12" fill="#594537" font-weight="700">ปั๊มน้ำ</text>
+        <!-- boiler -->
+        <rect x="355" y="128" width="118" height="176" rx="26" fill="#f4dfc9" stroke="#c28a59" stroke-width="2.5"/>
+        <path d="M367 168 H461 M367 250 H461" stroke="#d7a578" stroke-width="2"/>
+        <text x="414" y="205" text-anchor="middle" font-size="14" fill="#80512f" font-weight="700">หม้อต้ม</text>
+        <text x="414" y="224" text-anchor="middle" font-size="11" fill="#80512f">Boiler</text>
+        <path d="M380 278 Q414 261 448 278" stroke="#c87538" stroke-width="3" fill="none"/>
+        <!-- solenoid -->
+        <rect x="526" y="169" width="70" height="54" rx="9" fill="#e4dfef" stroke="#8274a6" stroke-width="2"/>
+        <rect x="548" y="151" width="26" height="20" rx="4" fill="#b8acd1" stroke="#8274a6"/>
+        <text x="561" y="201" text-anchor="middle" font-size="10" fill="#51456f" font-weight="700">วาล์ว</text>
+        <text x="561" y="239" text-anchor="middle" font-size="11" fill="#51456f">Solenoid</text>
+        <!-- group -->
+        <path d="M618 133 H656 V173 H645 V201 H629 V173 H618Z" fill="#d4d0ca" stroke="#77716a" stroke-width="2"/>
+        <path d="M623 201 H650 V216 H623Z" fill="#b7b0a7" stroke="#77716a"/>
+        <path d="M630 218 V244 M638 218 V244 M646 218 V244" stroke="#9b6b45" stroke-width="2"/>
+        <text x="637" y="268" text-anchor="middle" font-size="11" fill="#51483f" font-weight="700">หัวชง</text>
+        <text x="637" y="282" text-anchor="middle" font-size="10" fill="#51483f">Group head</text>
+        <!-- water paths -->
+        <path d="M178 220 H210" stroke="#3986b8" stroke-width="5" fill="none" marker-end="url(#arrowBlue)"/>
+        <path d="M291 222 H350" stroke="#3986b8" stroke-width="5" fill="none" marker-end="url(#arrowBlue)"/>
+        <path d="M474 195 H520" stroke="#c87538" stroke-width="5" fill="none" marker-end="url(#arrowHot)"/>
+        <path d="M597 195 H615" stroke="#c87538" stroke-width="5" fill="none" marker-end="url(#arrowHot)"/>
+        <text x="194" y="205" font-size="10" fill="#3986b8">น้ำเข้า</text>
+        <text x="307" y="207" font-size="10" fill="#3986b8">น้ำแรงดัน</text>
+        <text x="480" y="181" font-size="10" fill="#a65d2e">น้ำร้อน</text>
+        <!-- heating element and sensor -->
+        <path d="M385 315 Q398 330 411 315 T437 315" stroke="#c87538" stroke-width="4" fill="none"/>
+        <text x="411" y="347" text-anchor="middle" font-size="10" fill="#8d572f">ฮีตเตอร์ / เซนเซอร์</text>
+        <!-- drain -->
+        <path d="M640 244 V324 H575" stroke="#8d8790" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+        <rect x="526" y="310" width="92" height="32" rx="7" fill="#e1dce2" stroke="#9a929d"/>
+        <text x="572" y="330" text-anchor="middle" font-size="10" fill="#5d5661">ถาดน้ำทิ้ง</text>
+        <!-- numbered interactive pins -->
+        <g class="pin" data-part="tank" tabindex="0" role="button" aria-label="ถังน้ำ"><circle cx="104" cy="116" r="15"/><text x="104" y="120">1</text></g>
+        <g class="pin" data-part="pump" tabindex="0" role="button" aria-label="ปั๊มน้ำ"><circle cx="252" cy="158" r="15"/><text x="252" y="162">2</text></g>
+        <g class="pin" data-part="boiler" tabindex="0" role="button" aria-label="หม้อต้ม"><circle cx="414" cy="108" r="15"/><text x="414" y="112">3</text></g>
+        <g class="pin" data-part="heater" tabindex="0" role="button" aria-label="ฮีตเตอร์และเซนเซอร์"><circle cx="474" cy="316" r="15"/><text x="474" y="320">4</text></g>
+        <g class="pin" data-part="valve" tabindex="0" role="button" aria-label="โซลินอยด์วาล์ว"><circle cx="561" cy="128" r="15"/><text x="561" y="132">5</text></g>
+        <g class="pin" data-part="group" tabindex="0" role="button" aria-label="หัวชงและชาวเวอร์สกรีน"><circle cx="659" cy="113" r="15"/><text x="659" y="117">6</text></g>
+        <g class="pin" data-part="opv" tabindex="0" role="button" aria-label="วาล์วจำกัดแรงดัน"><circle cx="309" cy="270" r="15"/><text x="309" y="274">7</text></g>
+        <g class="pin" data-part="sensor" tabindex="0" role="button" aria-label="เกจวัดแรงดันและเซนเซอร์"><circle cx="492" cy="94" r="15"/><text x="492" y="98">8</text></g>
+      </svg>
+      <div class="flow-legend"><span><i class="blue"></i> น้ำจากถัง / น้ำเข้า</span><span><i class="orange"></i> น้ำร้อนสู่หัวชง</span><span><i class="dash"></i> ทางระบาย</span></div>
+      <div class="map-note">หมายเหตุ: แผนผังเป็นภาพรวมเชิงแนวคิด เครื่องจริงอาจจัดวางอุปกรณ์และเส้นทางน้ำต่างกัน เช่น Heat Exchanger, Dual Boiler หรือเครื่องที่ไม่มีถังน้ำภายใน</div>
+    </div>
+    <aside class="part-panel" id="partPanel" aria-live="polite">
+      <div class="part-number" id="partNumber">เลือกหมายเลข 1–8</div>
+      <h3 id="partName">แตะอุปกรณ์บนแผนผัง</h3>
+      <p class="part-desc" id="partDesc">เลือกจุดบนภาพเพื่อเรียนรู้หน้าที่และวิธีทำงานของอุปกรณ์แต่ละชิ้น</p>
+      <div class="part-info"><b>หน้าที่</b><p id="partFunction">อุปกรณ์แต่ละชิ้นมีหน้าที่เฉพาะในระบบน้ำ ความร้อน หรือการควบคุมแรงดัน</p></div>
+      <div class="part-info"><b>เส้นทางน้ำ / การทำงาน</b><p id="partRoute">เริ่มจากแหล่งน้ำ ผ่านระบบสร้างแรงดันและทำความร้อน ก่อนเข้าสู่หัวชง</p></div>
+      <div class="part-info warn"><b>อาการเมื่อมีปัญหา</b><p id="partFault">อาการที่เห็นอาจเกิดได้จากหลายสาเหตุ ควรตรวจอย่างเป็นลำดับและให้ช่างตรวจระบบภายใน</p></div>
+      <div class="part-info"><b>ข้อควรรู้</b><p id="partSafety">อย่าเปิดฝาครอบหรือซ่อมอุปกรณ์ไฟฟ้าและระบบแรงดันขณะเครื่องทำงานหรือยังร้อน</p></div>
+    </aside>
+  </div>
+  <div class="flow-steps">
+    <h3>เส้นทางน้ำแบบเข้าใจง่าย</h3>
+    <div class="steps">
+      <div><b>01 · ถังน้ำ</b><small>เก็บน้ำสะอาด</small></div><span>→</span>
+      <div><b>02 · ปั๊มน้ำ</b><small>สร้างแรงดัน</small></div><span>→</span>
+      <div><b>03 · ระบบทำความร้อน</b><small>ปรับอุณหภูมิ</small></div><span>→</span>
+      <div><b>04 · วาล์ว</b><small>ควบคุมทางน้ำ</small></div><span>→</span>
+      <div><b>05 · หัวชง</b><small>จ่ายน้ำผ่านกาแฟ</small></div>
+    </div>
+    <p class="map-note">ในเครื่องบางรุ่น ลำดับปั๊มกับหม้อต้มอาจต่างกัน และอาจมีวาล์ว/ทางบายพาสเพิ่มเติม</p>
+  </div>
 </section>
 
-<section class="lesson" data-category="ระบบน้ำ" data-search="vibration pump rotary pump ปั๊มสั่น ปั๊มโรตารี เสียง แรงดัน การต่อท่อน้ำ">
-<div class="lesson-head"><div class="kicker">LESSON 02 · PUMP SYSTEM</div><h2>ระบบปั๊มน้ำ: Vibration Pump และ Rotary Vane Pump</h2><p class="lead">ปั๊มทำหน้าที่ส่งน้ำให้เคลื่อนที่ในระบบ ส่วนแรงดันที่เกิดขึ้นสัมพันธ์กับความต้านทานของทางน้ำและการควบคุมภายในเครื่อง</p></div>
-<div class="tabs"><button class="tab active" data-pump="vibration">Vibration Pump</button><button class="tab" data-pump="rotary">Rotary Vane Pump</button></div>
-<div class="pump-visual"><div class="pump-icon" id="pumpIcon"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="17" y="28" width="66" height="44" rx="12" fill="#b68c68"/><path d="M28 50 H72 M50 34 V66" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M8 40 H17 M83 60 H92" stroke="#6b9caf" stroke-width="5" stroke-linecap="round"/></svg></div><div><h3 id="pumpTitle">Vibration Pump (ปั๊มสั่น)</h3><p id="pumpDesc">ใช้ขดลวดแม่เหล็กไฟฟ้าขับลูกสูบที่มีแม่เหล็กให้เคลื่อนที่ไป-กลับอย่างรวดเร็ว โดยมีสปริงช่วยคืนตำแหน่ง จึงส่งน้ำออกเป็นจังหวะ</p></div></div>
-<div id="pumpFacts" class="grid2" style="margin-top:12px">
-<div class="mini"><h3>ลักษณะทั่วไป</h3><p>มักมีเสียงสั่นชัดเจนขณะทำงาน ตัวปั๊มมีขนาดกะทัดรัดและพบได้บ่อยในเครื่องขนาดเล็ก</p></div>
-<div class="mini"><h3>ข้อควรรู้</h3><p>เสียงและแรงดันขึ้นกับรุ่น สภาพปั๊ม และการติดตั้ง ไม่ควรใช้เสียงเพียงอย่างเดียววินิจฉัยอาการเสีย</p></div>
-</div>
-<h3 class="subhead">เปรียบเทียบสองชนิด</h3>
-<div class="table-wrap"><table><thead><tr><th>หัวข้อ</th><th>Vibration Pump</th><th>Rotary Vane Pump</th></tr></thead><tbody>
-<tr><td>หลักการ</td><td>ลูกสูบเคลื่อนที่ไป-กลับด้วยแม่เหล็กไฟฟ้า</td><td>มอเตอร์หมุนชุดโรเตอร์และใบพัดเพื่อส่งน้ำ</td></tr>
-<tr><td>ลักษณะการไหล</td><td>ส่งน้ำเป็นจังหวะ</td><td>ส่งน้ำต่อเนื่องมากกว่า</td></tr>
-<tr><td>เสียง</td><td>มักได้ยินเสียงสั่นเป็นจังหวะ</td><td>โดยทั่วไปเสียงเบากว่า แต่ขึ้นกับเครื่องและการติดตั้ง</td></tr>
-<tr><td>ขนาดและต้นทุน</td><td>มักมีขนาดเล็กและต้นทุนต่ำกว่า</td><td>มักมีขนาดใหญ่และต้นทุนสูงกว่า</td></tr>
-<tr><td>การใช้งาน</td><td>พบได้บ่อยในเครื่องขนาดเล็ก</td><td>พบได้บ่อยในเครื่องเชิงพาณิชย์หลายรุ่น</td></tr>
-<tr><td>แหล่งน้ำ</td><td>ขึ้นกับการออกแบบของเครื่อง</td><td>ขึ้นกับการออกแบบของเครื่อง</td></tr>
-</tbody></table></div>
-<div class="note"><strong>จำง่าย ๆ:</strong> Vibration ใช้ลูกสูบขยับไป-กลับ ส่วน Rotary Vane ใช้ชุดใบพัดหมุนส่งน้ำ</div>
-<div class="note warn"><strong>อย่าเข้าใจผิด:</strong> Rotary Pump ไม่ได้ทำให้กาแฟอร่อยกว่า Vibration Pump โดยอัตโนมัติ คุณภาพช็อตขึ้นกับการออกแบบเครื่อง การควบคุมอุณหภูมิ แรงดัน/อัตราการไหล เมล็ดกาแฟ และการเตรียมผงกาแฟร่วมกัน</div>
+
+<section class="pump-lesson" aria-labelledby="pumpTitle">
+  <div class="pump-head">
+    <div class="map-kicker">LESSON 02 · PUMP SYSTEM</div>
+    <h2 id="pumpTitle">รู้จักระบบปั๊มน้ำ: Vibration Pump vs Rotary Pump</h2>
+    <p>ปั๊มมีหน้าที่สร้างการไหลและแรงดันให้น้ำเดินทางผ่านระบบชง แต่ชนิดปั๊มเพียงอย่างเดียวไม่ได้ตัดสินว่ากาแฟจะอร่อยหรือไม่</p>
+  </div>
+  <div class="pump-tabs" role="tablist" aria-label="เลือกชนิดปั๊ม">
+    <button class="pump-tab active" data-pump="vibration" role="tab" aria-selected="true">Vibration Pump</button>
+    <button class="pump-tab" data-pump="rotary" role="tab" aria-selected="false">Rotary Pump</button>
+  </div>
+  <div class="pump-detail" id="pumpDetail" aria-live="polite">
+    <div class="pump-visual" id="pumpVisual">
+      <svg viewBox="0 0 360 180" role="img" aria-label="ภาพจำลองปั๊มสั่น">
+        <rect x="14" y="20" width="332" height="140" rx="16" fill="#f8f4ef" stroke="#e5d9ce"/>
+        <rect x="52" y="62" width="112" height="56" rx="27" fill="#d9c6b5" stroke="#98745a" stroke-width="2"/>
+        <path d="M72 90 H144 M108 70 V110" stroke="#98745a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M164 90 H236" stroke="#3986b8" stroke-width="5" stroke-linecap="round"/>
+        <path d="M224 82 L238 90 L224 98" fill="none" stroke="#3986b8" stroke-width="3"/>
+        <path d="M54 50 Q108 26 162 50" stroke="#c87538" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+        <text x="108" y="139" text-anchor="middle" font-size="11" fill="#5b493d" font-weight="700">ลูกสูบสั่น</text>
+        <text x="270" y="84" text-anchor="middle" font-size="11" fill="#315e78" font-weight="700">ทางน้ำออก</text>
+        <text x="270" y="101" text-anchor="middle" font-size="10" fill="#786d65">ไปวงจรชง</text>
+      </svg>
+    </div>
+    <div class="pump-copy">
+      <div class="pump-label" id="pumpLabel">ปั๊มสั่น · Electromagnetic</div>
+      <h3 id="pumpName">Vibration Pump</h3>
+      <p id="pumpSummary">ใช้ขดลวดแม่เหล็กไฟฟ้าขับลูกสูบให้เคลื่อนที่ไป-กลับ เพื่อดันน้ำเป็นจังหวะ</p>
+      <div class="pump-facts">
+        <div><b>หลักการ</b><span id="pumpPrinciple">ขดลวดสร้างสนามแม่เหล็ก ดึงลูกสูบให้เคลื่อนที่และส่งน้ำผ่านวาล์วทางเดียว</span></div>
+        <div><b>ลักษณะทั่วไป</b><span id="pumpTraits">ขนาดกะทัดรัด มักมีเสียงสั่นที่ได้ยินชัด และพบได้บ่อยในเครื่องบ้านหรือเครื่องขนาดเล็ก</span></div>
+        <div><b>สิ่งที่ควรดูแล</b><span id="pumpCare">ตรวจการดูดน้ำและไล่อากาศตามคู่มือ ไม่ปล่อยให้ปั๊มทำงานโดยไม่มีน้ำ</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="pump-compare">
+    <h3>เปรียบเทียบให้เข้าใจง่าย</h3>
+    <div class="compare-scroll">
+      <table class="compare-table">
+        <thead><tr><th>หัวข้อ</th><th>Vibration Pump</th><th>Rotary Pump</th></tr></thead>
+        <tbody>
+          <tr><th>วิธีสร้างแรงดัน</th><td>ลูกสูบเคลื่อนที่ไป-กลับด้วยแม่เหล็กไฟฟ้า</td><td>โรเตอร์/ใบพัดหมุนในชุดปั๊ม</td></tr>
+          <tr><th>เสียงขณะทำงาน</th><td>มักได้ยินเสียงสั่นชัดกว่า</td><td>โดยทั่วไปเสียงนุ่มและเงียบกว่า แต่ขึ้นกับการติดตั้ง</td></tr>
+          <tr><th>ขนาดและต้นทุน</th><td>มักเล็กและประหยัดกว่า</td><td>มักใหญ่และมีต้นทุนสูงกว่า</td></tr>
+          <tr><th>การใช้งาน</th><td>พบมากในเครื่องบ้านและเครื่องขนาดกะทัดรัด</td><td>พบมากในเครื่องเชิงพาณิชย์หลายรุ่น และมีแบบต่อท่อน้ำ</td></tr>
+          <tr><th>คุณภาพช็อต</th><td colspan="2">ตัดสินจากชนิดปั๊มอย่างเดียวไม่ได้ ต้องดูแรงดันจริง การควบคุม การออกแบบเครื่อง และการตั้งสูตรร่วมกัน</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tip"><b>จำง่าย:</b> Vibration = ลูกสูบสั่นดันน้ำ · Rotary = ชุดโรเตอร์หมุนดันน้ำ ทั้งสองชนิดสามารถทำเอสเปรสโซที่ดีได้ หากระบบออกแบบและตั้งค่าเหมาะสม</div>
+  </div>
+  <div class="pump-check">
+    <h3>ถ้าเครื่องมีอาการผิดปกติ ควรเริ่มตรวจอะไร?</h3>
+    <div class="check-grid">
+      <div><b>น้ำไม่ออก / ปั๊มดัง</b><p>ตรวจระดับน้ำ ถังวางเข้าที่หรือไม่ วาล์วน้ำเข้า และอากาศในระบบตามคู่มือ</p></div>
+      <div><b>แรงดันไม่ขึ้น</b><p>ตรวจว่ามีน้ำเข้าเพียงพอหรือไม่ ตะกร้าอุดตันหรือไม่ และดูตำแหน่งเกจวัดแรงดัน</p></div>
+      <div><b>แรงดันแกว่ง</b><p>อาจเกี่ยวกับการจ่ายน้ำ การอุดตัน วาล์ว เกจ หรือการทำงานของปั๊ม ต้องตรวจทีละจุด</p></div>
+      <div><b>เสียงดังผิดปกติ</b><p>ตรวจการวางเครื่อง การสั่นของท่อ อากาศในระบบ และสภาพปั๊ม ไม่ควรสรุปว่าปั๊มเสียทันที</p></div>
+    </div>
+    <div class="tip warning-tip"><b>ความปลอดภัย:</b> ห้ามเปิดฝาครอบหรือจับสายไฟ/ขั้วต่อภายในขณะเสียบปลั๊ก ระบบปั๊มและหม้อต้มมีทั้งไฟฟ้า น้ำร้อน และแรงดัน ให้ช่างผู้ชำนาญตรวจซ่อม</div>
+  </div>
 </section>
 
-<section class="lesson" data-category="พื้นฐาน" data-search="อุณหภูมิ PID boiler brew head thermistor RTD เซนเซอร์">
-<div class="lesson-head"><div class="kicker">LESSON 03 · TEMPERATURE CONTROL</div><h2>อุณหภูมิและระบบ PID</h2><p class="lead">อุณหภูมิมีผลต่อการละลายสารจากกาแฟ แต่ค่าที่หน้าจอแสดงอาจไม่เท่ากับอุณหภูมิน้ำที่สัมผัสผงกาแฟจริง</p></div>
-<div class="grid2"><div class="mini"><h3>อุณหภูมิต่ำลง</h3><p>อาจทำให้การสกัดสารบางกลุ่มลดลง รสชาติอาจบางหรือเปรี้ยวเด่นขึ้น ทั้งนี้ขึ้นกับเมล็ดและสูตร</p></div><div class="mini"><h3>อุณหภูมิสูงขึ้น</h3><p>อาจเพิ่มการสกัดสารบางกลุ่มและบอดี้ แต่ถ้าสูงหรือสกัดมากเกินไปอาจเกิดความขม/ฝาดเด่นขึ้น</p></div></div>
-<h3 class="subhead">PID คืออะไร?</h3><p>PID เป็นระบบควบคุมที่คำนวณการทำงานของฮีตเตอร์จากความต่างระหว่างอุณหภูมิเป้าหมายกับค่าที่เซนเซอร์วัดได้ ช่วยควบคุมอุณหภูมิให้ใกล้ค่าที่ตั้งไว้มากขึ้น</p>
-<div class="note">ตัวอย่าง: ตั้งค่า 93°C หมายถึงค่าควบคุมตามตำแหน่งเซนเซอร์ของเครื่อง ไม่ได้ยืนยันว่าอุณหภูมิที่ผงกาแฟจะเท่ากับ 93°C พอดี</div>
-</section>
-
-<section class="lesson" data-category="พื้นฐาน" data-search="boiler หม้อต้ม single boiler heat exchanger dual boiler HX">
-<div class="lesson-head"><div class="kicker">LESSON 04 · BOILER SYSTEM</div><h2>รู้จักหม้อต้ม: Single Boiler, HX และ Dual Boiler</h2><p class="lead">รูปแบบหม้อต้มมีผลต่อการเตรียมน้ำชงและไอน้ำ รวมถึงความสะดวกในการใช้งาน</p></div>
-<div class="grid2"><div class="mini"><h3>Single Boiler</h3><p>ใช้หม้อต้มเดียวสลับการทำงานระหว่างชงกาแฟกับทำไอน้ำ โดยทั่วไปต้องรอให้อุณหภูมิเปลี่ยนตามโหมด</p></div><div class="mini"><h3>Heat Exchanger (HX)</h3><p>มีท่อแลกเปลี่ยนความร้อนสำหรับน้ำชงอยู่ภายในหม้อต้มไอน้ำ การควบคุมอุณหภูมิชงขึ้นกับการออกแบบและวิธีใช้งาน</p></div><div class="mini"><h3>Dual Boiler</h3><p>มีหม้อต้มแยกสำหรับชงกาแฟและไอน้ำ สามารถควบคุมอุณหภูมิแต่ละส่วนแยกกันได้ในหลายรุ่น</p></div><div class="mini"><h3>ข้อควรรู้</h3><p>จำนวนหม้อต้มอย่างเดียวไม่สามารถบอกคุณภาพช็อตได้ ต้องดูการออกแบบ การควบคุม และการใช้งานจริง</p></div></div>
-</section>
-
-<section class="lesson" data-category="ระบบน้ำ" data-search="แรงดัน pressure bar 9 bar OPV เกจ วาล์ว">
-<div class="lesson-head"><div class="kicker">LESSON 05 · PRESSURE & OPV</div><h2>แรงดันน้ำและวาล์ว OPV</h2><p class="lead">แรงดันเป็นหนึ่งในปัจจัยของการสกัด แต่ต้องพิจารณาร่วมกับอัตราการไหล ความละเอียดบด และความต้านทานของกาแฟในตะกร้า</p></div>
-<p><strong>bar</strong> เป็นหน่วยวัดแรงดัน เครื่องเอสเปรสโซจำนวนมากออกแบบให้สกัดใกล้ 9 bar แต่ค่าที่เหมาะสมขึ้นกับการออกแบบเครื่องและสูตรกาแฟ ไม่ใช่ค่าบังคับสำหรับทุกช็อต</p>
-<p><strong>OPV (Over Pressure Valve)</strong> เป็นวาล์วจำกัด/ระบายแรงดันส่วนเกินในระบบบางรูปแบบ ช่วยควบคุมแรงดันสูงสุดตามการตั้งค่าและการออกแบบ</p>
-<div class="note warn">ไม่ควรแนะนำให้ผู้ใช้ทั่วไปปรับ OPV เอง เพราะมีแรงดันและน้ำร้อนภายในเครื่อง ควรให้ช่างที่เข้าใจรุ่นเครื่องตรวจสอบ</div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="flow control pressure profiling flow profiling อัตราการไหล">
-<div class="lesson-head"><div class="kicker">LESSON 06 · FLOW & PRESSURE PROFILING</div><h2>Flow Control และ Pressure Profiling</h2><p class="lead">เป็นแนวทางควบคุมการไหลหรือแรงดันในช่วงต่าง ๆ ของการสกัด เพื่อปรับลักษณะการสกัดให้เหมาะกับกาแฟ</p></div>
-<div class="grid2"><div class="mini"><h3>Flow Control</h3><p>ควบคุมอัตราการไหลของน้ำ เช่น ปริมาณน้ำที่ส่งผ่านในแต่ละช่วงเวลา</p></div><div class="mini"><h3>Pressure Profiling</h3><p>ปรับรูปแบบแรงดันระหว่างช็อต เช่น เริ่มแรงดันต่ำแล้วค่อยเพิ่ม หรือลดแรงดันช่วงท้าย</p></div></div>
-<div class="note">การควบคุมสองแบบนี้เกี่ยวข้องกัน แต่ไม่ใช่สิ่งเดียวกัน และเครื่องทุกเครื่องไม่ได้รองรับการปรับได้อย่างอิสระ</div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="pre infusion preinfusion พรีอินฟิวชัน แช่ผงกาแฟ">
-<div class="lesson-head"><div class="kicker">LESSON 07 · PRE-INFUSION</div><h2>Pre-infusion คืออะไร?</h2><p class="lead">เป็นช่วงที่ทำให้ผงกาแฟได้รับน้ำก่อนเข้าสู่การสกัดหลัก บางระบบใช้แรงดันต่ำหรือปล่อยน้ำเป็นจังหวะ</p></div>
-<p>จุดประสงค์คือช่วยให้ผงกาแฟเปียกทั่วถึงขึ้น และอาจลดโอกาสเกิดช่องทางน้ำไหลผ่าน (channeling) ในบางเงื่อนไข ผลลัพธ์ขึ้นกับการบด การกระจายผงกาแฟ แรงดัน และระยะเวลา</p>
-<div class="note">Pre-infusion ไม่ได้ทำให้กาแฟดีขึ้นเสมอไป หากนานหรือไม่เหมาะกับเมล็ดและการเตรียม puck ก็อาจทำให้ช็อตไหลช้าหรือรสชาติไม่สมดุลได้</div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="dose yield ratio 1:2 espresso ristretto lungo 20g">
-<div class="lesson-head"><div class="kicker">LESSON 08 · DOSE & YIELD</div><h2>Dose, Yield และ Ratio</h2><p class="lead">Dose คือปริมาณผงกาแฟแห้ง ส่วน Yield คือปริมาณเครื่องดื่มกาแฟที่ได้ในถ้วย โดยทั่วไปควรชั่งเป็นกรัมเพื่อความแม่นยำ</p></div>
-<div class="table-wrap"><table><thead><tr><th>Ratio</th><th>Dose 20 g</th><th>ความหมายโดยย่อ</th></tr></thead><tbody><tr><td>1:1</td><td>20 g</td><td>เข้มข้นและปริมาณน้อย</td></tr><tr><td>1:1.5</td><td>30 g</td><td>เข้มข้น</td></tr><tr><td>1:2</td><td>40 g</td><td>อัตราส่วนเริ่มต้นที่นิยมใช้</td></tr><tr><td>1:2.5</td><td>50 g</td><td>ปริมาณมากขึ้น</td></tr><tr><td>1:3</td><td>60 g</td><td>เจือจางขึ้นเมื่อเทียบกับ dose เดิม</td></tr></tbody></table></div>
-<div class="note">Ratio เป็นจุดเริ่มต้นในการทดลอง ไม่ได้กำหนดรสชาติแบบตายตัว ควรชิมและปรับตามเมล็ดกาแฟ</div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="เวลา extraction time shot time วินาที">
-<div class="lesson-head"><div class="kicker">LESSON 09 · EXTRACTION TIME</div><h2>เวลาในการสกัดกาแฟ</h2><p class="lead">เวลาเป็นตัวแปรที่ใช้ติดตามความสม่ำเสมอ แต่ไม่ควรตัดสินคุณภาพจากเวลาเพียงตัวเดียว</p></div>
-<p>เวลาไหลได้รับผลจากความละเอียดบด ปริมาณผงกาแฟ การกระจายผง แรงดัน อัตราการไหล และเมล็ดกาแฟ ควรดู Dose, Yield, Time และรสชาติร่วมกัน</p>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="บดกาแฟ grind size ความละเอียด บดหยาบ บดละเอียด">
-<div class="lesson-head"><div class="kicker">LESSON 10 · GRIND SIZE</div><h2>ความละเอียดของผงกาแฟ</h2><p class="lead">การบดละเอียดหรือหยาบเปลี่ยนความต้านทานที่น้ำพบขณะไหลผ่านผงกาแฟ</p></div>
-<div class="grid2"><div class="mini"><h3>บดละเอียดขึ้น</h3><p>โดยทั่วไปน้ำไหลช้าลงและแรงต้านเพิ่มขึ้น แต่ถ้าละเอียดเกินไปอาจไหลติดหรือสกัดไม่สม่ำเสมอ</p></div><div class="mini"><h3>บดหยาบขึ้น</h3><p>โดยทั่วไปน้ำไหลเร็วขึ้น แรงต้านลดลง แต่อาจได้ช็อตบางหรือสกัดไม่พอในบางสูตร</p></div></div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="เปรี้ยว sour under extraction กาแฟ">
-<div class="lesson-head"><div class="kicker">LESSON 11 · SOURNESS</div><h2>ทำไมกาแฟถึงมีรสเปรี้ยว?</h2><p class="lead">ความเปรี้ยวอาจเป็นรสตามธรรมชาติของเมล็ด หรือเกิดจากการสกัดที่ยังไม่สมดุล</p></div>
-<p>หากเปรี้ยวแหลมและบาง อาจทดลองเพิ่ม Yield เล็กน้อย ปรับบดให้ละเอียดขึ้น หรือปรับอุณหภูมิอย่างระมัดระวังทีละตัวแปร แต่หากเป็นความเปรี้ยวแบบผลไม้ที่สะอาด อาจเป็นเอกลักษณ์ของเมล็ด</p>
-<div class="note">อย่าฟันธงว่ากาแฟเปรี้ยวเกิดจากอุณหภูมิต่ำหรือแรงดันต่ำเพียงอย่างเดียว ให้ตรวจสูตรและชิมประกอบ</div>
-</section>
-
-<section class="lesson" data-category="การสกัด" data-search="ขม bitter over extraction channeling">
-<div class="lesson-head"><div class="kicker">LESSON 12 · BITTERNESS</div><h2>ทำไมกาแฟถึงขมหรือฝาด?</h2><p class="lead">ความขมอาจมาจากระดับคั่ว เมล็ดกาแฟ การสกัด หรือความสะอาดของอุปกรณ์</p></div>
-<p>หากขมฝาดและแห้งติดปาก อาจตรวจว่าบดละเอียดเกินไปหรือ Yield มากเกินไปหรือไม่ ทดลองปรับทีละตัวแปร และตรวจคราบน้ำมันกาแฟที่หัวชงและตะกร้า</p>
-</section>
-
-<section class="lesson" data-category="พื้นฐาน" data-search="portafilter basket ด้ามชง ตะกร้ากรอง">
-<div class="lesson-head"><div class="kicker">LESSON 13 · PORTAFILTER & BASKET</div><h2>ด้ามชงและตะกร้ากรอง</h2><p class="lead">ด้ามชงยึดตะกร้ากรองเข้ากับหัวชง ส่วนตะกร้ากรองเป็นพื้นที่บรรจุผงกาแฟและกำหนดรูปแบบการไหลร่วมกับรูกรอง</p></div>
-<p>เลือกขนาดตะกร้าและ Dose ให้เหมาะกับความลึกของตะกร้า ไม่ควรใส่กาแฟมากจนชน shower screen หรือใส่น้อยจน puck หลวมเกินไป</p>
-</section>
-
-<section class="lesson" data-category="พื้นฐาน" data-search="shower screen หัวกระจายน้ำ">
-<div class="lesson-head"><div class="kicker">LESSON 14 · SHOWER SCREEN</div><h2>Shower Screen ทำหน้าที่อะไร?</h2><p class="lead">เป็นแผ่นกระจายน้ำบริเวณหัวชง ช่วยกระจายน้ำเข้าสู่ผงกาแฟตามการออกแบบของชุดหัวชง</p></div>
-<p>คราบกาแฟและตะกรันอาจอุดตันรูหรือทำให้การกระจายน้ำผิดปกติ ควรทำความสะอาดตามคู่มือเครื่องและตรวจสภาพเป็นระยะ</p>
-</section>
-
-<section class="lesson" data-category="ระบบน้ำ" data-search="solenoid valve three way valve วาล์วโซลินอยด์">
-<div class="lesson-head"><div class="kicker">LESSON 15 · SOLENOID VALVE</div><h2>Solenoid Valve และ Three-way Valve</h2><p class="lead">Solenoid Valve คือวาล์วที่ใช้ขดลวดแม่เหล็กไฟฟ้าควบคุมการเปิด-ปิดทางน้ำ</p></div>
-<p>Three-way valve มีสามทางเชื่อมต่อ ในเครื่องบางรุ่นใช้ระบายแรงดัน/น้ำจากบริเวณหัวชงหลังหยุดชง แต่ไม่ใช่เครื่องชงทุกเครื่องจะมีวาล์วชนิดนี้</p>
-</section>
-
-<section class="lesson" data-category="ระบบน้ำ" data-search="pressure gauge pressure sensor เกจแรงดัน">
-<div class="lesson-head"><div class="kicker">LESSON 16 · PRESSURE GAUGE</div><h2>เกจวัดแรงดันและเซนเซอร์</h2><p class="lead">เกจหรือเซนเซอร์แสดงค่าจากตำแหน่งที่ติดตั้ง จึงต้องรู้ว่ากำลังวัดแรงดันส่วนใดของระบบ</p></div>
-<p>ค่าที่อ่านได้อาจแตกต่างกันระหว่างแรงดันปั๊ม แรงดันหม้อต้ม และแรงดันขณะสกัด อย่าเปรียบเทียบตัวเลขโดยไม่ทราบตำแหน่งวัด</p>
-</section>
-
-<section class="lesson" data-category="ระบบน้ำ" data-search="water tank reservoir ถังน้ำ ท่อน้ำ filter">
-<div class="lesson-head"><div class="kicker">LESSON 17 · WATER SUPPLY</div><h2>ถังน้ำ ระบบท่อน้ำ และไส้กรอง</h2><p class="lead">เครื่องบางรุ่นใช้น้ำจากถัง บางรุ่นต่อท่อน้ำประปาโดยตรง และบางรุ่นรองรับได้ทั้งสองแบบ</p></div>
-<p>คุณภาพน้ำมีผลต่อรสชาติกาแฟและการเกิดตะกรัน ควรใช้น้ำตามค่าที่ผู้ผลิตกำหนด และเลือกไส้กรองให้เหมาะกับแหล่งน้ำ</p>
-<div class="note warn">ห้ามต่อท่อน้ำหรือปรับแรงดันน้ำเข้าโดยไม่ตรวจข้อกำหนดของรุ่นเครื่อง ควรให้ช่างติดตั้ง</div>
-</section>
-
-<section class="lesson" data-category="พื้นฐาน" data-search="steam wand ไอน้ำ นม สตีมนม">
-<div class="lesson-head"><div class="kicker">LESSON 18 · STEAM SYSTEM</div><h2>ระบบไอน้ำและก้านสตีมนม</h2><p class="lead">ไอน้ำจากหม้อต้มถูกส่งผ่านวาล์วและก้านสตีม เพื่อเพิ่มอุณหภูมิและสร้างเนื้อสัมผัสให้กับนม</p></div>
-<p>รูหัวก้านสตีมต้องสะอาดและไม่อุดตัน หลังใช้งานควรเช็ดก้านและเปิดไอน้ำไล่นมค้างตามวิธีที่ผู้ผลิตแนะนำ ระวังไอน้ำร้อนลวก</p>
-</section>
-
-<section class="lesson" data-category="พื้นฐาน" data-search="ไฟฟ้า heater SSR relay safety">
-<div class="lesson-head"><div class="kicker">LESSON 19 · ELECTRICAL & SAFETY</div><h2>ระบบไฟฟ้า ฮีตเตอร์ และอุปกรณ์ควบคุม</h2><p class="lead">ระบบไฟฟ้าจ่ายพลังงานให้ฮีตเตอร์ ปั๊ม และวงจรควบคุม เช่น รีเลย์หรือ SSR ในเครื่องบางรุ่น</p></div>
-<p>เซนเซอร์ส่งข้อมูลอุณหภูมิไปยังชุดควบคุม ส่วนรีเลย์หรือ SSR ทำหน้าที่สั่งจ่ายไฟให้ฮีตเตอร์ตามการออกแบบของเครื่อง</p>
-<div class="note warn">อย่าเปิดฝาเครื่องหรือแตะวงจรไฟฟ้าภายในเอง แม้ปิดสวิตช์แล้วอาจยังมีไฟค้างหรือมีน้ำร้อนและแรงดันอยู่ภายใน ให้ช่างผู้ชำนาญตรวจสอบ</div>
-</section>
-
-<section class="lesson" data-category="ดูแลรักษา" data-search="backflush ล้างหัวชง blind basket">
-<div class="lesson-head"><div class="kicker">LESSON 20 · BACKFLUSH</div><h2>การ Backflush ล้างระบบหัวชง</h2><p class="lead">เป็นการล้างทางน้ำบริเวณหัวชงในเครื่องที่ออกแบบให้รองรับ โดยใช้อุปกรณ์และน้ำยาตามคู่มือ</p></div>
-<p>เครื่องที่ไม่มี three-way valve หรือไม่ได้ออกแบบมารองรับ อาจไม่เหมาะกับการ Backflush แบบเดียวกัน ตรวจคู่มือรุ่นเครื่องก่อนเสมอ</p>
-</section>
-
-<section class="lesson" data-category="ดูแลรักษา" data-search="descale scale ตะกรัน ล้างหม้อต้ม">
-<div class="lesson-head"><div class="kicker">LESSON 21 · DESCALING</div><h2>ตะกรันเกิดขึ้นได้อย่างไร?</h2><p class="lead">แร่ธาตุในน้ำบางชนิดสามารถตกตะกอนเมื่อได้รับความร้อนและสะสมในหม้อต้ม ท่อ หรือวาล์ว</p></div>
-<p>การป้องกันเริ่มจากใช้น้ำที่มีคุณสมบัติเหมาะสมและบำรุงรักษาตามรอบที่ผู้ผลิตแนะนำ ไม่ควรใช้น้ำยาขจัดตะกรันแบบสุ่ม เพราะอาจไม่เหมาะกับวัสดุหรือระบบภายใน</p>
-</section>
-
-<section class="lesson" data-category="ดูแลรักษา" data-search="warm up อุ่นเครื่อง อุณหภูมิเสถียร">
-<div class="lesson-head"><div class="kicker">LESSON 22 · WARM-UP</div><h2>ทำไมต้องรอเครื่องอุ่นก่อนชง?</h2><p class="lead">การอุ่นเครื่องช่วยให้หม้อต้ม หัวชง และชิ้นส่วนที่เกี่ยวข้องมีอุณหภูมิใกล้สภาวะใช้งานมากขึ้น</p></div>
-<p>เวลาที่เหมาะสมแตกต่างกันตามรุ่นและการออกแบบ บางเครื่องมีระบบควบคุมอุณหภูมิหรือวิธีเร่งอุ่นเฉพาะ ควรทำตามคู่มือผู้ผลิต</p>
-</section>
-
-<section class="lesson" data-category="ดูแลรักษา" data-search="troubleshooting น้ำไม่ออก ปั๊มดัง แรงดันไม่ขึ้น">
-<div class="lesson-head"><div class="kicker">LESSON 23 · TROUBLESHOOTING</div><h2>อาการเบื้องต้นที่ควรสังเกต</h2><p class="lead">อาการเดียวกันอาจเกิดได้จากหลายสาเหตุ รายการนี้เป็นแนวทางสังเกตเบื้องต้น ไม่ใช่การวินิจฉัยยืนยัน</p></div>
-<details><summary>กดชงแล้วน้ำไม่ออก</summary><div class="inside">ตรวจระดับน้ำในถัง การวางถังและการต่อแหล่งน้ำตามคู่มือ รวมถึงดูว่ามีการอุดตันหรือไม่ หากยังไม่หายให้หยุดใช้งานและติดต่อช่าง</div></details>
-<details><summary>ปั๊มมีเสียงดังผิดปกติ</summary><div class="inside">อาจเกี่ยวกับน้ำเข้าไม่พอ มีอากาศในทางน้ำ การติดตั้ง หรือสภาพปั๊ม ไม่ควรสรุปว่าปั๊มเสียจากเสียงอย่างเดียว</div></details>
-<details><summary>แรงดันไม่ขึ้นหรือขึ้นช้า</summary><div class="inside">อาจเกี่ยวกับการจ่ายน้ำ การรั่ว การอุดตัน ปั๊ม หรือวาล์ว ต้องตรวจตามขั้นตอนของรุ่นเครื่องโดยช่าง</div></details>
-<details><summary>แรงดันแกว่ง</summary><div class="inside">อาจเกิดจากการไหลไม่สม่ำเสมอ การเตรียมผงกาแฟ หรือระบบควบคุม/ปั๊ม ควรตรวจค่าขณะไม่มีผงกาแฟและขณะสกัดโดยผู้ชำนาญ</div></details>
-<div class="note warn">หากมีน้ำรั่ว กลิ่นไหม้ ไฟรั่ว เบรกเกอร์ตัด หรือเสียงผิดปกติรุนแรง ให้หยุดใช้และตัดไฟอย่างปลอดภัย จากนั้นติดต่อช่าง</div>
-</section>
-
-<section class="lesson" data-category="ดูแลรักษา" data-search="maintenance checklist บำรุงรักษา ทำความสะอาด">
-<div class="lesson-head"><div class="kicker">LESSON 24 · DAILY CARE</div><h2>เช็กลิสต์ดูแลเครื่องชงกาแฟ</h2><p class="lead">การดูแลสม่ำเสมอช่วยลดคราบกาแฟและปัญหาที่ป้องกันได้</p></div>
-<div class="grid2"><div class="mini"><h3>หลังใช้งาน</h3><p>เช็ดก้านสตีม ล้างตะกร้าและด้ามชง เช็ดบริเวณหัวชงตามคู่มือ</p></div><div class="mini"><h3>ทุกวัน</h3><p>ตรวจระดับน้ำ ถาดรองน้ำ และความสะอาดบริเวณเครื่อง</p></div><div class="mini"><h3>ตามรอบ</h3><p>ทำความสะอาดระบบหัวชง เปลี่ยนไส้กรอง และตรวจสภาพอุปกรณ์ตามคำแนะนำผู้ผลิต</p></div><div class="mini"><h3>เมื่อพบความผิดปกติ</h3><p>บันทึกอาการและหยุดใช้เมื่อมีความเสี่ยงด้านไฟฟ้า น้ำร้อน หรือแรงดัน</p></div></div>
-</section>
-
-</div>
-<div id="empty" class="empty hidden">ไม่พบบทเรียนที่ตรงกับคำค้นหา</div>
-<div class="footer">COFFEE MACHINE ACADEMY · คู่มือเพื่อการเรียนรู้<br>รายละเอียดและขั้นตอนซ่อมบำรุงให้ยึดคู่มือของเครื่องแต่ละรุ่นเป็นหลัก</div>
+<div id="lessons"></div><div class="empty" id="empty">ไม่พบหัวข้อที่ค้นหา ลองใช้คำอื่น</div>
 </main>
+<footer>COFFEE MACHINE ACADEMY · เนื้อหาเพื่อการเรียนรู้ หลักการและค่าที่เหมาะสมอาจแตกต่างตามรุ่นเครื่อง</footer>
 <script>
-const partInfo={
-tank:{title:"1 · ถังน้ำ (Water Tank)",role:"เก็บน้ำสะอาดสำหรับจ่ายเข้าสู่ระบบของเครื่อง",path:"น้ำจากถังจะถูกส่งไปยังปั๊มหรือชุดจ่ายน้ำตามการออกแบบของเครื่อง ไม่ควรอนุมานเส้นทางจากภาพแนวคิดเพียงอย่างเดียว",symptom:"น้ำไม่พอ ถังวางไม่เข้าที่ หรือทางดูดน้ำมีอากาศ อาจทำให้เครื่องดูดน้ำไม่ได้หรือทำงานผิดปกติ"},
-pump:{title:"2 · ปั๊มน้ำ (Pump)",role:"สร้างการไหลและส่งน้ำเข้าสู่ระบบเครื่องชง",path:"ปั๊มส่งน้ำเข้าสู่วงจรไฮดรอลิกของเครื่อง ตำแหน่งที่น้ำไปต่อ เช่น หม้อต้ม วงจรชง หรือวาล์ว ขึ้นกับการออกแบบของรุ่นนั้น",symptom:"อาจพบเสียงผิดปกติ น้ำไม่ไหล หรือแรงดันไม่เป็นไปตามปกติ แต่ต้องตรวจแหล่งน้ำ วาล์ว และการอุดตันร่วมด้วย"},
-boiler:{title:"3 · หม้อต้ม (Boiler)",role:"เก็บและให้ความร้อนแก่น้ำ หรือสร้างไอน้ำตามชนิดระบบ",path:"หม้อต้มอาจทำหน้าที่เก็บน้ำร้อน สร้างไอน้ำ หรือเป็นส่วนหนึ่งของวงจรแลกเปลี่ยนความร้อน เส้นทางน้ำต่างกันตามระบบ Single Boiler, HX และ Dual Boiler",symptom:"อุณหภูมิไม่ถึง น้ำร้อนผิดปกติ หรือมีตะกรันสะสม อาจเกี่ยวข้องกับฮีตเตอร์ เซนเซอร์ หรือระบบควบคุม"},
-heater:{title:"4 · ฮีตเตอร์และเซนเซอร์",role:"ฮีตเตอร์ให้ความร้อน ส่วนเซนเซอร์ตรวจวัดอุณหภูมิ ณ ตำแหน่งที่ติดตั้ง",path:"ชุดควบคุมใช้ข้อมูลจากเซนเซอร์เพื่อสั่งการฮีตเตอร์",symptom:"อุณหภูมิแกว่งหรือไม่ถึงเป้าหมาย อาจเกิดจากเซนเซอร์ ฮีตเตอร์ วงจรควบคุม หรือการตั้งค่า"},
-valve:{title:"5 · Solenoid Valve",role:"ควบคุมการเปิด-ปิดทางน้ำด้วยแม่เหล็กไฟฟ้า",path:"เส้นทางน้ำที่วาล์วควบคุมขึ้นกับจำนวนทางและการออกแบบของเครื่อง",symptom:"น้ำไม่ผ่าน วาล์วมีเสียงหรือรั่ว อาจเกิดจากคราบตะกรัน สิ่งอุดตัน หรือคอยล์วาล์ว"},
-group:{title:"6 · หัวชง (Group Head)",role:"เป็นจุดเชื่อมต่อระหว่างเครื่องกับด้ามชงและกระจายน้ำลงบนผงกาแฟ",path:"น้ำจากระบบจ่ายเข้าสู่หัวชง ผ่าน shower screen แล้วกระจายลงบนกาแฟ",symptom:"น้ำกระจายไม่สม่ำเสมอ มีคราบกาแฟหรือรอยรั่วบริเวณซีล อาจต้องทำความสะอาดหรือตรวจซีล"},
-opv:{title:"7 · OPV (Over Pressure Valve)",role:"จำกัดหรือระบายแรงดันส่วนเกินตามค่าที่ออกแบบหรือตั้งไว้ในระบบที่มีวาล์วชนิดนี้",path:"เมื่อแรงดันถึงค่าที่กำหนด วาล์วอาจระบายน้ำกลับทางดูด ถังน้ำ หรือทางระบายอื่นตามการออกแบบ ไม่ใช่ทุกเครื่องมี OPV แบบเดียวกัน",symptom:"แรงดันสูงหรือต่ำผิดปกติอาจเกี่ยวข้องกับการตั้งค่า วาล์ว หรืออุปกรณ์อื่น ไม่ควรปรับเอง"},
-gauge:{title:"8 · เกจวัดแรงดัน (Pressure Gauge)",role:"แสดงแรงดัน ณ จุดที่ติดตั้งเกจ",path:"เกจแสดงแรงดัน ณ จุดที่ต่อเข้าระบบ อาจเป็นแรงดันหม้อต้ม แรงดันปั๊ม หรือแรงดันวงจรชง จึงต้องทราบตำแหน่งวัดก่อนแปลผล",symptom:"เข็มไม่ขยับหรือค่าไม่น่าเชื่อถือ อาจเกิดจากเกจหรือทางวัด แต่ต้องทราบตำแหน่งวัดก่อนแปลผล"}
-};
-function showPart(key){const d=partInfo[key];if(!d)return;document.getElementById("partDetail").innerHTML=`<h3>${d.title}</h3><p><strong>หน้าที่:</strong> ${d.role}</p><p><strong>เส้นทาง/หลักการ:</strong> ${d.path}</p><p><strong>อาการที่อาจพบ:</strong> ${d.symptom}</p>`}
-document.querySelectorAll(".hotspot").forEach(el=>{el.addEventListener("click",()=>showPart(el.dataset.part));el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();showPart(el.dataset.part)}})});
-const pumpContent={
-vibration:{title:"Vibration Pump (ปั๊มสั่น)",desc:"ใช้ขดลวดแม่เหล็กไฟฟ้าขับลูกสูบที่มีแม่เหล็กให้เคลื่อนที่ไป-กลับอย่างรวดเร็ว โดยมีสปริงช่วยคืนตำแหน่ง จึงส่งน้ำออกเป็นจังหวะ",facts:["มักมีเสียงสั่นชัดเจนขณะทำงาน ตัวปั๊มมีขนาดกะทัดรัดและพบได้บ่อยในเครื่องขนาดเล็ก","เสียงและแรงดันขึ้นกับรุ่น สภาพปั๊ม และการติดตั้ง ไม่ควรใช้เสียงเพียงอย่างเดียววินิจฉัยอาการเสีย"],svg:'<rect x="17" y="28" width="66" height="44" rx="12" fill="#b68c68"/><path d="M28 50 H72 M50 34 V66" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M8 40 H17 M83 60 H92" stroke="#6b9caf" stroke-width="5" stroke-linecap="round"/>'},
-rotary:{title:"Rotary Vane Pump (ปั๊มโรตารีแบบใบพัด)",desc:"ใช้มอเตอร์หมุนโรเตอร์ที่ติดตั้งเยื้องศูนย์ภายในห้องปั๊ม ใบพัดเลื่อนตามการหมุนเพื่อกักและผลักน้ำจากทางเข้าไปทางออก",facts:["โดยทั่วไปทำงานเสียงเบากว่าและมีการไหลต่อเนื่องมากกว่า แต่เสียงจริงขึ้นกับมอเตอร์ ฐานยึด และโครงสร้างเครื่อง","พบได้บ่อยในเครื่องเชิงพาณิชย์หลายรุ่น แต่ไม่ควรสรุปว่าใช้ได้เฉพาะระบบท่อน้ำ ต้องตรวจว่าเครื่องรองรับแหล่งน้ำแบบใด"],svg:'<circle cx="50" cy="50" r="34" fill="#b68c68"/><circle cx="50" cy="50" r="11" fill="#fff"/><path d="M50 16 V39 M84 50 H61 M50 84 V61 M16 50 H39" stroke="#fff" stroke-width="7" stroke-linecap="round"/>'}
-};
-document.querySelectorAll("[data-pump]").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll("[data-pump]").forEach(b=>b.classList.toggle("active",b===btn));const p=pumpContent[btn.dataset.pump];document.getElementById("pumpTitle").textContent=p.title;document.getElementById("pumpDesc").textContent=p.desc;document.getElementById("pumpIcon").innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true">${p.svg}</svg>`;document.getElementById("pumpFacts").innerHTML=`<div class="mini"><h3>ลักษณะทั่วไป</h3><p>${p.facts[0]}</p></div><div class="mini"><h3>ข้อควรรู้</h3><p>${p.facts[1]}</p></div>`}));
-const search=document.getElementById("search"),filter=document.getElementById("filter"),cards=[...document.querySelectorAll(".lesson")];
-function applyFilter(){const q=search.value.trim().toLowerCase(),cat=filter.value;let count=0;cards.forEach(card=>{const matchText=(card.innerText+" "+card.dataset.search).toLowerCase().includes(q),matchCat=cat==="all"||card.dataset.category===cat;const show=matchText&&matchCat;card.classList.toggle("hidden",!show);if(show)count++});document.getElementById("empty").classList.toggle("hidden",count!==0)}
-search.addEventListener("input",applyFilter);filter.addEventListener("change",applyFilter);
+const data=[
+["พื้นฐานเครื่องชง","เครื่องชงกาแฟทำงานอย่างไร","ภาพรวม","เครื่องชงเอาน้ำที่มีอุณหภูมิและแรงดันเหมาะสมส่งผ่านผงกาแฟที่บดและอัดในด้ามชง เพื่อสกัดสารละลายออกมาเป็นเอสเปรสโซ","ระบบหลักประกอบด้วยแหล่งน้ำ หม้อต้ม/ตัวทำความร้อน ปั๊ม ชุดควบคุม วาล์ว และหัวชง","รสชาติไม่ได้ขึ้นกับเครื่องอย่างเดียว แต่ยังขึ้นกับเมล็ดกาแฟ ระดับคั่ว ความสด การบด ปริมาณผงกาแฟ และสูตรสกัด","ควบคุมตัวแปรทีละอย่างและชิมเปรียบเทียบ จึงจะรู้ว่าสิ่งใดทำให้รสชาติเปลี่ยน", "taste"],
+["พื้นฐานเครื่องชง","Single Boiler, Heat Exchanger และ Dual Boiler","ระบบทำความร้อน","Single Boiler ใช้หม้อต้มเดียวสลับงานชงกับไอน้ำ, Heat Exchanger ใช้หม้อต้มไอน้ำและท่อน้ำชงแลกเปลี่ยนความร้อน, Dual Boiler แยกหม้อต้มชงกับไอน้ำ","ความสามารถในการรักษาอุณหภูมิและการชงพร้อมตีฟองนมแตกต่างกันตามการออกแบบและการควบคุม","ความนิ่งของอุณหภูมิมีผลต่อความสม่ำเสมอของการสกัด แต่ระบบที่ซับซ้อนกว่าไม่ได้รับประกันว่ากาแฟจะอร่อยกว่าเสมอ","ดูรูปแบบการใช้งาน จำนวนแก้วต่อวัน และการชงต่อเนื่องก่อนเลือกเครื่อง","taste"],
+["อุณหภูมิและความร้อน","อุณหภูมิน้ำชง (Brew Temperature)","Temperature","อุณหภูมิน้ำที่สัมผัสผงกาแฟระหว่างการสกัด อุณหภูมิสูงขึ้นมักเพิ่มอัตราการละลายของสารหลายชนิด ส่วนอุณหภูมิต่ำลงมักชะลอการสกัด","อุณหภูมิต่ำเกินไปอาจทำให้ช็อตบางหรือเปรี้ยวแหลมจากการสกัดไม่สมดุล ส่วนสูงเกินไปอาจทำให้รสขม ฝาด หรือหนักเกิน ทั้งนี้ขึ้นกับเมล็ดและสูตร","ลองเริ่มในช่วงประมาณ 90–94°C แล้วปรับทีละ 1°C โดยคงโดส อัตราส่วน และการบดให้ใกล้เคียงเดิม","อุณหภูมิไม่ใช่ปุ่มลดเปรี้ยวหรือเพิ่มหวานแบบตรงตัว ต้องดูรสชาติรวมและการสกัดร่วมด้วย","taste"],
+["อุณหภูมิและความร้อน","PID คืออะไร","ระบบควบคุมอุณหภูมิ","PID เป็นชุดควบคุมที่ปรับการจ่ายพลังงานให้ตัวทำความร้อน เพื่อรักษาอุณหภูมิใกล้ค่าเป้าหมาย โดยตอบสนองต่อความคลาดเคลื่อนตามการควบคุม","ช่วยให้อุณหภูมิควบคุมได้ละเอียดและสม่ำเสมอขึ้นเมื่อเทียบกับระบบควบคุมแบบง่ายในหลายกรณี","อุณหภูมิที่นิ่งช่วยให้ช็อตแต่ละครั้งทำซ้ำได้ง่ายขึ้น จึงช่วยให้ปรับสูตรและวิเคราะห์รสชาติได้แม่นยำ","ตัวเลขบนหน้าจออาจเป็นอุณหภูมิหม้อต้ม ไม่ใช่อุณหภูมิน้ำที่ผงกาแฟได้รับจริง","taste"],
+["อุณหภูมิและความร้อน","Boiler Temperature กับ Brew Head Temperature","ความร้อน","Boiler Temperature คืออุณหภูมิในหม้อต้ม ส่วน Brew Head Temperature คืออุณหภูมิบริเวณชุดหัวชง/น้ำที่ส่งถึงกาแฟ ซึ่งอาจต่างกัน","มีการสูญเสียหรือถ่ายเทความร้อนระหว่างหม้อต้ม ท่อ และหัวชง ค่าจริงขึ้นกับการออกแบบเครื่องและสภาวะการใช้งาน","หากตั้งหม้อต้ม 93°C ไม่ได้แปลว่าน้ำที่สัมผัสกาแฟจะมี 93°C พอดี","อย่าเทียบตัวเลขข้ามรุ่นโดยไม่ดูตำแหน่งเซนเซอร์และวิธีวัด","taste"],
+["อุณหภูมิและความร้อน","ความเสถียรของอุณหภูมิ","Temperature Stability","หมายถึงความสามารถของเครื่องในการรักษาอุณหภูมิระหว่างชงและช็อตต่อเนื่อง","ได้รับผลจากขนาดหม้อต้ม ระบบทำความร้อน การควบคุม PID การไหลของน้ำ และการออกแบบหัวชง","อุณหภูมิที่แกว่งมากอาจทำให้ช็อตแต่ละครั้งมีรสชาติไม่เหมือนกัน","วอร์มเครื่องตามคู่มือ และทำความสะอาดหัวชงสม่ำเสมอ","taste"],
+["แรงดันและปั๊ม","แรงดันสกัด (Pressure)","Pressure","แรงดันคือแรงที่ผลักน้ำให้ไหลผ่านกาแฟในตะกร้ากรอง เกจอาจแสดงแรงดันคนละตำแหน่ง เช่น ที่ปั๊มหรือที่หัวชง","แรงดันสัมพันธ์กับการไหล ความต้านทานของผงกาแฟ และรูปแบบการสกัด","แรงดันสูงไม่ได้แปลว่ารสชาติดีขึ้นเสมอ หากบดละเอียดหรืออัดแน่นเกิน น้ำอาจไหลช้าและเกิดการสกัดไม่สม่ำเสมอ","ประมาณ 9 bar เป็นจุดอ้างอิงที่พบได้บ่อยสำหรับเอสเปรสโซ แต่สูตรและเครื่องบางแบบใช้โปรไฟล์อื่นได้","taste"],
+["แรงดันและปั๊ม","ปั๊มสั่น (Vibration Pump)","Pump","ใช้การสั่นของลูกสูบแม่เหล็กไฟฟ้าเพื่อดันน้ำ มักพบในเครื่องขนาดเล็กและเครื่องบ้าน","มีเสียงและรูปแบบแรงดันเป็นจังหวะตามลักษณะปั๊ม ความนิ่งขึ้นกับการออกแบบและระบบควบคุมด้วย","การเปลี่ยนแปลงแรงดันอาจส่งผลต่อรูปแบบการไหล แต่ไม่ได้บอกคุณภาพรสชาติโดยตรง","ติดตั้งเครื่องบนพื้นมั่นคง ตรวจสายดูดน้ำและทำความสะอาดตามคู่มือ","care"],
+["แรงดันและปั๊ม","ปั๊มโรตารี (Rotary Pump)","Pump","ใช้ชุดใบพัด/โรเตอร์หมุนเพื่อสร้างแรงดันน้ำ พบในเครื่องเชิงพาณิชย์หลายรุ่น","โดยทั่วไปทำงานเงียบและรองรับการใช้งานต่อเนื่องได้ดี แต่ขนาด ราคา และการบำรุงรักษามักสูงกว่า","ช่วยให้ระบบจ่ายน้ำทำงานสม่ำเสมอได้ แต่รสชาติยังขึ้นกับการตั้งค่าและการสกัดทั้งหมด","ตรวจแรงดัน น้ำเข้า และการรั่วซึมตามรอบบริการ","care"],
+["แรงดันและปั๊ม","เกจวัดแรงดัน (Pressure Gauge)","การอ่านค่า","แสดงแรงดันในจุดที่ติดตั้ง เช่น หม้อต้ม ปั๊ม หรือวงจรชง","ตำแหน่งติดตั้งทำให้ค่าที่อ่านได้แตกต่างกัน จึงควรรู้ว่าเกจวัดตรงไหน","ช่วยวินิจฉัยว่าแรงดันขณะชงอยู่ในช่วงที่คาดไว้หรือไม่ แต่ไม่สามารถบอกการสกัดดีหรือไม่ดีได้ลำพัง","เปรียบเทียบค่าขณะชงจริงกับค่าตอนน้ำไหลเปล่า และอ้างอิงคู่มือรุ่นนั้น","taste"],
+["แรงดันและปั๊ม","OPV / วาล์วจำกัดแรงดัน","Pressure Relief","วาล์ว OPV จำกัดแรงดันสูงสุดในวงจร โดยระบายน้ำส่วนเกินกลับถังหรือทางระบายตามการออกแบบ","ช่วยป้องกันแรงดันสูงเกินค่าที่ตั้งไว้ และทำให้ระบบมีขอบเขตการทำงาน","ช่วยควบคุมแรงดันสกัดให้ใกล้ค่าที่ตั้ง แต่ไม่แก้ปัญหาการบดหรือการกระจายผงที่ไม่สม่ำเสมอ","การปรับ OPV ควรให้ช่างหรือผู้ที่เข้าใจระบบทำ เพราะแต่ละเครื่องมีวิธีตั้งต่างกัน","care"],
+["การไหลและการแช่กาแฟ","อัตราการไหล (Flow Rate)","Flow","ปริมาณน้ำที่ไหลผ่านระบบต่อหน่วยเวลา อาจแสดงเป็น ml/s หรือควบคุมด้วยวาล์ว/โปรไฟล์การไหล","การไหลเร็วหรือช้าสัมพันธ์กับแรงดัน ความละเอียดบด ความต้านทานของ puck และการออกแบบเครื่อง","การไหลที่เปลี่ยนไปเปลี่ยนเวลาสัมผัสและรูปแบบการสกัด แต่ไหลช้าไม่ได้หมายความว่าดีกว่าเสมอ","สังเกตทั้งน้ำหนักเครื่องดื่ม เวลา และรสชาติ ไม่ดูความเร็วอย่างเดียว","taste"],
+["การไหลและการแช่กาแฟ","Pre-infusion (พรีอินฟิวชัน)","การแช่ผงกาแฟ","ช่วงเริ่มให้น้ำสัมผัสผงกาแฟด้วยแรงดันหรือการไหลต่ำ ก่อนเข้าสู่การสกัดเต็มรูปแบบ","ช่วยให้ผงกาแฟเปียกทั่วและ puck อิ่มน้ำก่อนแรงดันหลัก โดยรูปแบบขึ้นกับเครื่อง","อาจช่วยลดการเกิดช่องทางน้ำไหลลัด (channeling) ในบางกรณี และทำให้การสกัดสม่ำเสมอขึ้น","เวลาและแรงดันที่เหมาะสมขึ้นกับกาแฟ การบด และเครื่อง ไม่จำเป็นต้องแช่นานทุกสูตร","taste"],
+["การไหลและการแช่กาแฟ","Pressure Profiling","การควบคุมแรงดันตามช่วง","การเปลี่ยนแรงดันระหว่างช็อต เช่น เริ่มต่ำ เพิ่มขึ้น แล้วลดลงช่วงท้าย","ทำให้แรงดันไม่คงที่ตลอดการสกัด และสัมพันธ์กับการไหลผ่าน puck","ใช้ปรับสัมผัสและสมดุลรสชาติได้ แต่ต้องทดลองอย่างเป็นระบบ","บันทึกโปรไฟล์พร้อมโดส yield เวลา และรสชาติทุกครั้ง","taste"],
+["การไหลและการแช่กาแฟ","Flow Profiling","การควบคุมการไหลตามช่วง","การกำหนดปริมาณน้ำที่ไหลในแต่ละช่วงของการสกัด แทนการใช้แรงดันคงที่อย่างเดียว","เครื่องอาจควบคุมด้วยวาล์ว ปั๊ม หรือระบบเฉพาะของผู้ผลิต","สามารถเปลี่ยนรูปแบบการสกัดและความรู้สึกในปาก แต่ผลขึ้นกับกาแฟและการตั้งค่า","ควรเรียนรู้หน่วยและขีดจำกัดของเครื่องแต่ละรุ่นก่อนปรับ","taste"],
+["ระบบน้ำและวาล์ว","Solenoid Valve (โซลินอยด์วาล์ว)","วาล์วไฟฟ้า","วาล์วที่ใช้ขดลวดแม่เหล็กไฟฟ้าเปิดหรือปิดทางน้ำตามคำสั่งของเครื่อง","ควบคุมการจ่ายน้ำเข้าหัวชงหรือระบายน้ำหลังจบช็อตในเครื่องที่ออกแบบให้ใช้","ช่วยให้เริ่ม/หยุดน้ำและระบายแรงดันได้เป็นระบบ","หากมีน้ำไหลไม่หยุดหรือระบายผิดปกติ ควรตรวจโดยช่าง","care"],
+["ระบบน้ำและวาล์ว","วาล์ว 3 ทาง (Three-way Valve)","ระบบระบายแรงดัน","วาล์วที่สลับทางน้ำระหว่างจ่ายเข้าหัวชงกับระบายแรงดันออกหลังหยุดชง","เมื่อหยุดปั๊ม วาล์วอาจเปิดทางระบายแรงดันจากหัวชงลงถาดน้ำทิ้ง","ช่วยลดแรงดันค้างในด้ามชง ทำให้ถอดด้ามชงได้สะดวกขึ้นและ puck แห้งขึ้นในหลายเครื่อง","ไม่ใช่เครื่องทุกรุ่นที่มีวาล์วชนิดนี้","care"],
+["ระบบน้ำและวาล์ว","Water Tank และระบบน้ำเข้า","แหล่งน้ำ","เครื่องอาจใช้น้ำจากถังภายในหรือท่อน้ำประปาที่ต่อผ่านระบบกรอง","คุณภาพน้ำและแรงดันน้ำเข้ามีผลต่อการทำงานและการเกิดตะกรัน","น้ำที่มีแร่ธาตุเหมาะสมช่วยลดปัญหาตะกรันและยังมีผลต่อรสชาติ","ใช้น้ำตามข้อกำหนดผู้ผลิต ไม่ใช้น้ำกลั่นบริสุทธิ์โดยไม่ตรวจคำแนะนำ","care"],
+["ระบบน้ำและวาล์ว","ระบบกรองน้ำและความกระด้าง","Water Filter","ไส้กรองอาจลดคลอรีน กลิ่น ตะกอน หรือปรับแร่ธาตุ/ความกระด้างตามชนิดของไส้กรอง","น้ำกระด้างมากเพิ่มความเสี่ยงตะกรัน ส่วนน้ำที่มีแร่ธาตุน้อยเกินไปอาจไม่เหมาะกับเครื่องบางรุ่น","แร่ธาตุในน้ำมีผลต่อการรับรู้รสชาติและประสิทธิภาพการสกัด","เลือกไส้กรองจากผลตรวจน้ำและข้อกำหนดเครื่อง ไม่ใช้คำว่าไส้กรองเหมือนกันทุกชนิด","care"],
+["ระบบน้ำและวาล์ว","Backflush และการล้างหัวชง","การทำความสะอาด","การล้างย้อนใช้ blind basket และน้ำยาที่เหมาะสมในเครื่องที่รองรับ เพื่อชะล้างคราบกาแฟจากทางระบาย","คราบน้ำมันกาแฟสะสมทำให้เกิดกลิ่นหืนและอุดตันได้","หัวชงสะอาดช่วยไม่ให้กลิ่นเก่ารบกวนรสชาติแก้วใหม่","ทำตามคู่มือเครื่อง ใช้น้ำยาสำหรับเครื่องเอสเปรสโซ และอย่า backflush เครื่องที่ไม่รองรับ","care"],
+["ระบบไอน้ำและนม","Steam Boiler และระบบไอน้ำ","Steam","หม้อต้มไอน้ำสร้างไอน้ำแรงดันสำหรับตีฟองนม โดยอุณหภูมิและแรงดันสัมพันธ์กัน","หม้อต้มไอน้ำมักทำงานที่อุณหภูมิสูงกว่าวงจรชง","ไอน้ำมีผลต่อเนื้อสัมผัสและอุณหภูมินม ไม่ได้สกัดกาแฟโดยตรง","เปิดไอน้ำไล่น้ำค้างตามขั้นตอน และเช็ดก้านสตีมทุกครั้ง","care"],
+["ระบบไอน้ำและนม","Steam Wand และหัวปล่อยไอน้ำ","ก้านสตีม","ก้านสตีมส่งไอน้ำเข้าไปในนม รูหัวปล่อยและจำนวนรูมีผลต่อลักษณะการหมุนวน","ตำแหน่งปลายก้านและการเติมอากาศกำหนดฟองและการหมุนวนของนม","การตีที่เหมาะสมช่วยให้ได้นมเนียนละเอียดและเทลาเต้อาร์ตได้ง่าย","เช็ดก้านทันทีหลังใช้และ purge ไล่นมที่ค้างในปลายก้าน","care"],
+["ระบบไอน้ำและนม","แรงดันไอน้ำ","Steam Pressure","แรงดันในหม้อต้มไอน้ำมีผลต่อกำลังและความต่อเนื่องของไอน้ำที่ออกจากก้าน","แรงดันสูงขึ้นอาจทำให้ไอน้ำแรงขึ้น แต่ต้องเหมาะกับการออกแบบและการควบคุมเครื่อง","ไอน้ำที่เหมาะช่วยให้ตีฟองได้เร็วและควบคุมเนื้อสัมผัสได้","อย่าปรับ pressure switch หรือวาล์วนิรภัยเอง","care"],
+["ระบบด้ามชงและตะกร้า","Portafilter และ Basket","อุปกรณ์สกัด","Portafilter คือด้ามชง ส่วน basket คือตะกร้ากรองที่ใส่ผงกาแฟ มีขนาดและรูปทรงต่างกัน","จำนวนรู รูปทรง และความแม่นยำของ basket ส่งผลต่อการกระจายน้ำและความต้านทาน","ตะกร้าที่เหมาะกับโดสช่วยให้ puck มีความลึกและการสกัดสม่ำเสมอขึ้น","ใช้โดสให้อยู่ในช่วงที่ตะกร้ารองรับ ไม่อัดจนชน shower screen","taste"],
+["ระบบด้ามชงและตะกร้า","Shower Screen และ Group Head","หัวชง","Group head เป็นชุดจ่ายน้ำลงด้ามชง ส่วน shower screen ช่วยกระจายน้ำให้ทั่วหน้ากาแฟ","คราบกาแฟและตะกรันอาจอุดรูหรือทำให้การกระจายน้ำผิดปกติ","การกระจายน้ำสม่ำเสมอช่วยลดโอกาสเกิดจุดที่น้ำไหลแรงเฉพาะบริเวณ","ล้างหัวชงและแปรงคราบรอบซีลเป็นประจำ","care"],
+["ระบบไฟฟ้าและความปลอดภัย","Thermostat และ Thermal Fuse","ระบบป้องกันความร้อน","Thermostat ควบคุมอุณหภูมิด้วยการตัดต่อวงจร ส่วน thermal fuse เป็นอุปกรณ์ตัดวงจรเมื่อร้อนเกินตามค่าที่กำหนด","เป็นส่วนหนึ่งของการควบคุมและป้องกันความเสียหายจากความร้อน","ไม่ได้ใช้ปรับรสชาติโดยตรง แต่ช่วยให้เครื่องทำงานในขอบเขตปลอดภัย","ห้ามบายพาสอุปกรณ์ป้องกัน หากตัดบ่อยให้ช่างตรวจหาสาเหตุ","care"],
+["ระบบไฟฟ้าและความปลอดภัย","ระบบไฟฟ้าและกำลังวัตต์","Electrical System","ฮีตเตอร์ ปั๊ม และวงจรควบคุมใช้พลังงานไฟฟ้า กำลังวัตต์บอกอัตราการใช้พลังงานขณะทำงาน ไม่ใช่คุณภาพกาแฟโดยตรง","กำลังฮีตเตอร์สัมพันธ์กับความเร็วในการทำความร้อนและการฟื้นตัวของอุณหภูมิ แต่ยังขึ้นกับฉนวนและขนาดหม้อต้ม","ระบบที่ฟื้นตัวเร็วช่วยรองรับการชงต่อเนื่องได้ดีขึ้นในบางสถานการณ์","ใช้แรงดันไฟและวงจรตามสเปกผู้ผลิต หลีกเลี่ยงปลั๊กพ่วงที่ไม่ได้มาตรฐาน","care"],
+["การดูแลและแก้ปัญหา","ตะกรัน (Scale) และการล้างตะกรัน","Maintenance","แร่ธาตุในน้ำอาจตกตะกอนเป็นตะกรันเมื่อได้รับความร้อน สะสมในหม้อต้ม ท่อ และวาล์ว","ตะกรันลดประสิทธิภาพการถ่ายเทความร้อนและอาจอุดตันทางน้ำ","เครื่องที่มีตะกรันอาจร้อนช้า น้ำไหลผิดปกติ หรืออุณหภูมิไม่นิ่ง","การล้างตะกรันต้องทำตามคู่มือ บางเครื่องควรให้ศูนย์บริการดำเนินการ","care"],
+["การดูแลและแก้ปัญหา","การวอร์มเครื่องก่อนชง","Warm-up","หลังเปิดเครื่อง หม้อต้มอาจร้อนถึงค่าที่ตั้งก่อนที่หัวชงและชิ้นส่วนโลหะจะเสถียรเต็มที่","เวลาวอร์มขึ้นกับชนิดเครื่อง ขนาดหัวชง และการออกแบบทางความร้อน","การวอร์มให้ทั่วช่วยให้การสกัดมีความสม่ำเสมอขึ้น","ทำตามเวลาที่ผู้ผลิตแนะนำ และ flush น้ำตามความเหมาะสมของรุ่น","taste"],
+["การดูแลและแก้ปัญหา","น้ำไหลช้า ช็อตขาด หรือแรงดันสูง","Troubleshooting","สาเหตุอาจมาจากบดละเอียดเกิน โดสมาก การกระจายผงไม่ดี ตะกร้าอุดตัน หรือระบบน้ำมีปัญหา","อย่าสรุปว่าเป็นปั๊มเสียจากอาการเดียว ต้องแยกปัญหาจากกาแฟและตัวเครื่อง","การไหลผิดปกติทำให้เวลาและการสกัดเปลี่ยน ส่งผลให้รสชาติไม่สมดุล","เริ่มตรวจจากการบด โดส ตะกร้า และความสะอาด ก่อนให้ช่างตรวจระบบภายใน","care"],
+["การดูแลและแก้ปัญหา","ทำไมช็อตเปรี้ยวหรือขม","การวิเคราะห์รสชาติ","รสเปรี้ยวหรือขมเกิดได้จากหลายปัจจัย เช่น เมล็ด ระดับคั่ว การสกัด อุณหภูมิ การบด และอัตราส่วน","ช็อตเปรี้ยวแหลมอาจสัมพันธ์กับการสกัดไม่พอ แต่กาแฟบางชนิดมี acidity ตามธรรมชาติ ส่วนความขมอาจมาจากเมล็ดหรือการสกัดที่ไม่สมดุล","ต้องชิมร่วมกับ body ความหวาน กลิ่น และ aftertaste ไม่ตัดสินจากรสเดียว","ปรับทีละตัวแปร เช่น เพิ่ม yield เล็กน้อยหรือปรับบด แล้วบันทึกผล","taste"]
+];
+const cats=["ทั้งหมด",...new Set(data.map(x=>x[0]))];let active="ทั้งหมด";
+const filters=document.getElementById("filters"),list=document.getElementById("lessons");
+cats.forEach(c=>{let b=document.createElement("button");b.className="filter"+(c==="ทั้งหมด"?" active":"");b.textContent=c;b.onclick=()=>{active=c;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.textContent===c));render()};filters.appendChild(b)});
+function render(){let q=document.getElementById("search").value.trim().toLowerCase(),mode=document.getElementById("sort").value;list.innerHTML="";let shown=0;
+data.forEach((d,i)=>{let hay=d.join(" ").toLowerCase();if(active!=="ทั้งหมด"&&d[0]!==active)return;if(q&&!hay.includes(q))return;if(mode==="taste"&&d[7]!=="taste")return;if(mode==="care"&&d[7]!=="care")return;shown++;
+let card=document.createElement("article");card.className="card";card.innerHTML=`<div class="cardhead"><div class="num">${String(i+1).padStart(2,"0")}</div><div class="heading"><b>${d[1]}</b><small>${d[0]} · ${d[2]}</small></div><div class="chev">⌄</div></div><div class="content"><span class="tag">${d[7]==="taste"?"เกี่ยวข้องกับรสชาติ":"การใช้งานและดูแลระบบ"}</span><h3>คืออะไร / ทำงานอย่างไร</h3><p>${d[3]}</p><h3>หลักการทำงานและสิ่งที่ควรรู้</h3><p>${d[4]}</p><h3>มีผลต่อกาแฟอย่างไร</h3><p>${d[5]}</p><div class="tip"><b>คำแนะนำ:</b> ${d[6]}</div></div>`;
+card.querySelector(".cardhead").onclick=()=>card.classList.toggle("open");list.appendChild(card);
+});document.getElementById("empty").style.display=shown?"none":"block";
+}
+document.getElementById("search").addEventListener("input",render);document.getElementById("sort").addEventListener("change",render);render();
 </script>
 </body></html>
